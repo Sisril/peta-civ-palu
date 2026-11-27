@@ -1,0 +1,215 @@
+indikator,tahun_di_tabel_terbaru,tabel,judul_tabel,tema,satuan,sumber_asli,halaman_pdf
+luas_km2,2025,1.1.1,Luas daerah menurut kecamatan,geografi,,Kemendagri (Permendagri 137/2017),58
+luas_pct_kota,2025,1.1.1,Luas daerah menurut kecamatan,geografi,,Kemendagri (Permendagri 137/2017),59
+jumlah_pulau,2025,1.1.1,Luas daerah menurut kecamatan,geografi,,Kemendagri (Permendagri 137/2017),59
+tinggi_mdpl,2025,1.1.2,Tinggi wilayah dan jarak ke ibu kota,geografi,,Kemendagri,60
+jarak_ke_ibukota_km,2025,1.1.2,Tinggi wilayah dan jarak ke ibu kota,geografi,,Kemendagri,60
+kel_tepi_laut,2025,1.1.3,Jumlah kelurahan menurut letak (tepi laut),geografi,kelurahan,"BPS, Podes",61
+kel_bukan_tepi_laut,2025,1.1.3,Jumlah kelurahan menurut letak (tepi laut),geografi,kelurahan,"BPS, Podes",61
+kel_topografi_lembah,2025,1.1.4,Jumlah kelurahan menurut topografi,geografi,kelurahan,"BPS, Podes",62
+kel_topografi_lereng_puncak,2025,1.1.4,Jumlah kelurahan menurut topografi,geografi,kelurahan,"BPS, Podes",62
+kel_topografi_dataran,2025,1.1.4,Jumlah kelurahan menurut topografi,geografi,kelurahan,"BPS, Podes",62
+hutan_apl_ha,2025,1.1.5,Luas kawasan hutan,geografi,ha,SK MenLHK SK.6624/2021,63
+hutan_lindung_ha,2025,1.1.5,Luas kawasan hutan,geografi,ha,SK MenLHK SK.6624/2021,63
+hutan_produksi_terbatas_ha,2025,1.1.5,Luas kawasan hutan,geografi,ha,SK MenLHK SK.6624/2021,63
+kawasan_suaka_alam_ha,2025,1.1.5,Luas kawasan hutan,geografi,ha,SK MenLHK SK.6624/2021,64
+luas_wilayah_hutan_tabel_ha,2025,1.1.5,Luas kawasan hutan,geografi,ha,SK MenLHK SK.6624/2021,64
+kelurahan_n,2025,2.1.2,"Jumlah kelurahan, RW, dan RT",pemerintahan,unit,BPS (Perka 29/2018),81
+rw_n,2025,2.1.2,"Jumlah kelurahan, RW, dan RT",pemerintahan,unit,BPS (Perka 29/2018),81
+rt_n,2025,2.1.2,"Jumlah kelurahan, RW, dan RT",pemerintahan,unit,BPS (Perka 29/2018),81
+pbb_potensi_rp,2025,2.4.3,Potensi dan realisasi PBB,keuangan,,Bapenda Kota Palu,95
+pbb_realisasi_rp,2025,2.4.3,Potensi dan realisasi PBB,keuangan,,Bapenda Kota Palu,95
+pbb_realisasi_pct,2025,2.4.3,Potensi dan realisasi PBB,keuangan,,Bapenda Kota Palu,95
+penduduk_jiwa,2025,3.1.1,"Penduduk, laju pertumbuhan, kepadatan, rasio jenis kelamin",penduduk,,Disdukcapil Kota Palu,113
+laju_pertumbuhan_pct,2025,3.1.1,"Penduduk, laju pertumbuhan, kepadatan, rasio jenis kelamin",penduduk,,Disdukcapil Kota Palu,113
+penduduk_pct_kota,2025,3.1.1,"Penduduk, laju pertumbuhan, kepadatan, rasio jenis kelamin",penduduk,,Disdukcapil Kota Palu,114
+kepadatan_jiwa_km2,2025,3.1.1,"Penduduk, laju pertumbuhan, kepadatan, rasio jenis kelamin",penduduk,,Disdukcapil Kota Palu,114
+rasio_jenis_kelamin,2025,3.1.1,"Penduduk, laju pertumbuhan, kepadatan, rasio jenis kelamin",penduduk,,Disdukcapil Kota Palu,115
+tk_sekolah_negeri,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,137
+tk_sekolah_swasta,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,137
+tk_sekolah_total,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,137
+tk_guru_negeri,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,138
+tk_guru_swasta,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,138
+tk_guru_total,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,138
+tk_murid_negeri,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,139
+tk_murid_swasta,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,139
+tk_murid_total,2025/2026,4.1.1,"Sekolah, guru, murid TK (Kemendikdasmen)",pendidikan,,Dapodik,139
+ra_sekolah_total,2025/2026,4.1.2,"Sekolah, guru, murid RA (Kemenag; semua swasta)",pendidikan,,"Kemenag, EMIS",140
+ra_guru_total,2025/2026,4.1.2,"Sekolah, guru, murid RA (Kemenag; semua swasta)",pendidikan,,"Kemenag, EMIS",140
+ra_murid_total,2025/2026,4.1.2,"Sekolah, guru, murid RA (Kemenag; semua swasta)",pendidikan,,"Kemenag, EMIS",140
+sd_sekolah_negeri,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,141
+sd_sekolah_swasta,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,141
+sd_sekolah_total,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,141
+sd_guru_negeri,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,142
+sd_guru_swasta,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,142
+sd_guru_total,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,142
+sd_murid_negeri,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,143
+sd_murid_swasta,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,143
+sd_murid_total,2025/2026,4.1.3,"Sekolah, guru, murid SD",pendidikan,,Dapodik,143
+mi_sekolah_negeri,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",144
+mi_sekolah_swasta,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",144
+mi_sekolah_total,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",144
+mi_guru_negeri,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",145
+mi_guru_swasta,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",145
+mi_guru_total,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",145
+mi_murid_negeri,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",146
+mi_murid_swasta,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",146
+mi_murid_total,2025/2026,4.1.4,"Sekolah, guru, murid MI (Kemenag)",pendidikan,,"Kemenag, EMIS",146
+smp_sekolah_negeri,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,147
+smp_sekolah_swasta,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,147
+smp_sekolah_total,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,147
+smp_guru_negeri,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,148
+smp_guru_swasta,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,148
+smp_guru_total,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,148
+smp_murid_negeri,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,149
+smp_murid_swasta,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,149
+smp_murid_total,2025/2026,4.1.5,"Sekolah, guru, murid SMP",pendidikan,,Dapodik,149
+mts_sekolah_negeri,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",150
+mts_sekolah_swasta,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",150
+mts_sekolah_total,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",150
+mts_guru_negeri,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",151
+mts_guru_swasta,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",151
+mts_guru_total,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",151
+mts_murid_negeri,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",152
+mts_murid_swasta,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",152
+mts_murid_total,2025/2026,4.1.6,"Sekolah, guru, murid MTs (Kemenag)",pendidikan,,"Kemenag, EMIS",152
+sma_sekolah_negeri,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,153
+sma_sekolah_swasta,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,153
+sma_sekolah_total,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,153
+sma_guru_negeri,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,154
+sma_guru_swasta,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,154
+sma_guru_total,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,154
+sma_murid_negeri,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,155
+sma_murid_swasta,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,155
+sma_murid_total,2025/2026,4.1.7,"Sekolah, guru, murid SMA",pendidikan,,Dapodik,155
+smk_sekolah_negeri,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,156
+smk_sekolah_swasta,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,156
+smk_sekolah_total,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,156
+smk_guru_negeri,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,157
+smk_guru_swasta,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,157
+smk_guru_total,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,157
+smk_murid_negeri,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,158
+smk_murid_swasta,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,158
+smk_murid_total,2025/2026,4.1.8,"Sekolah, guru, murid SMK",pendidikan,,Dapodik,158
+ma_sekolah_negeri,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",159
+ma_sekolah_swasta,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",159
+ma_sekolah_total,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",159
+ma_guru_negeri,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",160
+ma_guru_swasta,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",160
+ma_guru_total,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",160
+ma_murid_negeri,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",161
+ma_murid_swasta,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",161
+ma_murid_total,2025/2026,4.1.9,"Sekolah, guru, murid MA (Kemenag)",pendidikan,,"Kemenag, EMIS",161
+pt_n_negeri,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,162
+pt_n_swasta,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,162
+pt_n_total,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,162
+pt_dosen_negeri,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,163
+pt_dosen_swasta,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,163
+pt_dosen_total,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,163
+pt_mahasiswa_negeri,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,164
+pt_mahasiswa_swasta,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,164
+pt_mahasiswa_total,2025/2026,4.1.10,"Perguruan tinggi, dosen, mahasiswa",pendidikan,,Perguruan tinggi di Kota Palu,164
+kel_ada_sd,2025,4.1.11,Jumlah kelurahan yang memiliki fasilitas sekolah,pendidikan,kelurahan,"BPS, Podes",165
+kel_ada_smp,2025,4.1.11,Jumlah kelurahan yang memiliki fasilitas sekolah,pendidikan,kelurahan,"BPS, Podes",166
+kel_ada_sma,2025,4.1.11,Jumlah kelurahan yang memiliki fasilitas sekolah,pendidikan,kelurahan,"BPS, Podes",167
+kel_ada_smk,2025,4.1.11,Jumlah kelurahan yang memiliki fasilitas sekolah,pendidikan,kelurahan,"BPS, Podes",168
+kel_ada_pt,2025,4.1.11,Jumlah kelurahan yang memiliki fasilitas sekolah,pendidikan,kelurahan,"BPS, Podes",169
+kel_ada_rsu,2025,4.2.1,Jumlah kelurahan yang memiliki sarana kesehatan,kesehatan,kelurahan,"BPS, Podes",174
+kel_ada_rs_khusus,2025,4.2.1,Jumlah kelurahan yang memiliki sarana kesehatan,kesehatan,kelurahan,"BPS, Podes",175
+kel_ada_puskesmas,2025,4.2.1,Jumlah kelurahan yang memiliki sarana kesehatan,kesehatan,kelurahan,"BPS, Podes",176
+kel_ada_pustu,2025,4.2.1,Jumlah kelurahan yang memiliki sarana kesehatan,kesehatan,kelurahan,"BPS, Podes",177
+kel_ada_polindes,2025,4.2.1,Jumlah kelurahan yang memiliki sarana kesehatan,kesehatan,kelurahan,"BPS, Podes",178
+kel_ada_apotek,2025,4.2.1,Jumlah kelurahan yang memiliki sarana kesehatan,kesehatan,kelurahan,"BPS, Podes",179
+rs_umum,2025,4.2.3,"Rumah sakit, puskesmas, posyandu",kesehatan,unit,Dinas Kesehatan Kota Palu,181
+rs_khusus,2025,4.2.3,"Rumah sakit, puskesmas, posyandu",kesehatan,unit,Dinas Kesehatan Kota Palu,181
+rs_bersalin,2025,4.2.3,"Rumah sakit, puskesmas, posyandu",kesehatan,unit,Dinas Kesehatan Kota Palu,182
+puskesmas,2025,4.2.3,"Rumah sakit, puskesmas, posyandu",kesehatan,unit,Dinas Kesehatan Kota Palu,182
+posyandu,2025,4.2.3,"Rumah sakit, puskesmas, posyandu",kesehatan,unit,Dinas Kesehatan Kota Palu,183
+polindes,2025,4.2.3,"Rumah sakit, puskesmas, posyandu",kesehatan,unit,Dinas Kesehatan Kota Palu,183
+kasus_dbd,2025,4.2.4,Kasus kejadian luar biasa,kesehatan,kasus,Dinas Kesehatan Kota Palu,184
+kasus_covid19,2025,4.2.4,Kasus kejadian luar biasa,kesehatan,kasus,Dinas Kesehatan Kota Palu,184
+balita_gizi_buruk,2025,4.2.6,Gizi buruk/kurang balita dan ibu hamil KEK,kesehatan,orang,Dinas Kesehatan Kota Palu,186
+balita_gizi_kurang,2025,4.2.6,Gizi buruk/kurang balita dan ibu hamil KEK,kesehatan,orang,Dinas Kesehatan Kota Palu,186
+ibu_hamil_kek,2025,4.2.6,Gizi buruk/kurang balita dan ibu hamil KEK,kesehatan,orang,Dinas Kesehatan Kota Palu,186
+kel_bencana_banjir,2025,4.6.1,Jumlah kelurahan yang mengalami bencana alam,bencana,kelurahan,"BPS, Podes",235
+kel_bencana_gempa,2025,4.6.1,Jumlah kelurahan yang mengalami bencana alam,bencana,kelurahan,"BPS, Podes",235
+kel_bencana_longsor,2025,4.6.1,Jumlah kelurahan yang mengalami bencana alam,bencana,kelurahan,"BPS, Podes",235
+bencana_banjir,2025,4.6.2,Jumlah kejadian bencana alam,bencana,kejadian,(tidak disebut),236
+bencana_banjir_bandang,2025,4.6.2,Jumlah kejadian bencana alam,bencana,kejadian,(tidak disebut),236
+bencana_longsor,2025,4.6.2,Jumlah kejadian bencana alam,bencana,kejadian,(tidak disebut),236
+bencana_gempa,2025,4.6.2,Jumlah kejadian bencana alam,bencana,kejadian,(tidak disebut),236
+bencana_tsunami,2025,4.6.2,Jumlah kejadian bencana alam,bencana,kejadian,(tidak disebut),236
+bencana_puting_beliung,2025,4.6.2,Jumlah kejadian bencana alam,bencana,kejadian,(tidak disebut),236
+huntap_n,2025,4.6.3,Hunian tetap (huntap) korban bencana,bencana,unit,BPBD Kota Palu,237
+huntap_terisi,2025,4.6.3,Hunian tetap (huntap) korban bencana,bencana,unit,BPBD Kota Palu,237
+huntap_belum_terisi,2025,4.6.3,Hunian tetap (huntap) korban bencana,bencana,unit,BPBD Kota Palu,237
+keluarga_penerima_bantuan,2025,4.6.4,Keluarga penerima bantuan,sosial,keluarga,Dinas Sosial Kota Palu,238
+rumah_n,2025,4.6.6,Rumah tidak layak huni (RTLH) dan layak huni (RLH),sosial,rumah,Dinas Perumahan dan Kawasan Permukiman Kota Palu,240
+rtlh_n,2025,4.6.6,Rumah tidak layak huni (RTLH) dan layak huni (RLH),sosial,rumah,Dinas Perumahan dan Kawasan Permukiman Kota Palu,240
+rlh_n,2025,4.6.6,Rumah tidak layak huni (RTLH) dan layak huni (RLH),sosial,rumah,Dinas Perumahan dan Kawasan Permukiman Kota Palu,240
+kebakaran,2025,4.6.7,Kejadian kebakaran,bencana,kejadian,(tidak disebut),241
+non_kebakaran,2025-12,4.6.8,Kejadian non-kebakaran per bulan,bencana,kejadian,(tidak disebut),242
+padi_luas_tanam_ha,2025,5.1.2,Luas tanam dan luas panen padi,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",257
+padi_luas_panen_ha,2025,5.1.2,Luas tanam dan luas panen padi,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",257
+sawah_padi_1x_ha,2025,5.1.4,Penggunaan lahan sawah,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",259
+sawah_padi_2x_ha,2025,5.1.4,Penggunaan lahan sawah,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",259
+sawah_padi_3x_ha,2025,5.1.4,Penggunaan lahan sawah,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",259
+sawah_tanaman_lain_ha,2025,5.1.4,Penggunaan lahan sawah,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",260
+sawah_tidak_ditanami_ha,2025,5.1.4,Penggunaan lahan sawah,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",260
+sawah_total_ha,2025,5.1.4,Penggunaan lahan sawah,pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",260
+lahan_sawah_ha,2025,5.1.5,"Penggunaan lahan (sawah, pertanian bukan sawah, bukan pertanian)",pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",261
+lahan_pertanian_bukan_sawah_ha,2025,5.1.5,"Penggunaan lahan (sawah, pertanian bukan sawah, bukan pertanian)",pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",261
+lahan_bukan_pertanian_ha,2025,5.1.5,"Penggunaan lahan (sawah, pertanian bukan sawah, bukan pertanian)",pertanian,ha,"BPS, SP Tanaman Pangan (angka sementara)",261
+panen_bawang_merah_ha,2025,5.2.1,Luas panen sayuran,pertanian,ha,"BPS, SPH-SBS",262
+panen_terung_ha,2025,5.2.1,Luas panen sayuran,pertanian,ha,"BPS, SPH-SBS",262
+panen_cabai_rawit_ha,2025,5.2.1,Luas panen sayuran,pertanian,ha,"BPS, SPH-SBS",263
+panen_bayam_ha,2025,5.2.1,Luas panen sayuran,pertanian,ha,"BPS, SPH-SBS",263
+panen_petsai_ha,2025,5.2.1,Luas panen sayuran,pertanian,ha,"BPS, SPH-SBS",264
+panen_tomat_ha,2025,5.2.1,Luas panen sayuran,pertanian,ha,"BPS, SPH-SBS",264
+panen_kangkung_ha,2025,5.2.1,Luas panen sayuran,pertanian,ha,"BPS, SPH-SBS",264
+produksi_bawang_merah_ku,2025,5.2.2,Produksi sayuran,pertanian,kuintal,"BPS, SPH-SBS",265
+produksi_terung_ku,2025,5.2.2,Produksi sayuran,pertanian,kuintal,"BPS, SPH-SBS",265
+produksi_cabai_rawit_ku,2025,5.2.2,Produksi sayuran,pertanian,kuintal,"BPS, SPH-SBS",266
+produksi_bayam_ku,2025,5.2.2,Produksi sayuran,pertanian,kuintal,"BPS, SPH-SBS",266
+produksi_petsai_ku,2025,5.2.2,Produksi sayuran,pertanian,kuintal,"BPS, SPH-SBS",267
+produksi_tomat_ku,2025,5.2.2,Produksi sayuran,pertanian,kuintal,"BPS, SPH-SBS",267
+produksi_kangkung_ku,2025,5.2.2,Produksi sayuran,pertanian,kuintal,"BPS, SPH-SBS",267
+produksi_mangga_ku,2025,5.2.13,Produksi buah-buahan,pertanian,kuintal,BPS-Kementan (Ditjen Hortikultura),282
+produksi_nangka_ku,2025,5.2.13,Produksi buah-buahan,pertanian,kuintal,BPS-Kementan (Ditjen Hortikultura),282
+produksi_belimbing_ku,2025,5.2.13,Produksi buah-buahan,pertanian,kuintal,BPS-Kementan (Ditjen Hortikultura),283
+produksi_pisang_ku,2025,5.2.13,Produksi buah-buahan,pertanian,kuintal,BPS-Kementan (Ditjen Hortikultura),283
+produksi_pepaya_ku,2025,5.2.13,Produksi buah-buahan,pertanian,kuintal,BPS-Kementan (Ditjen Hortikultura),284
+produksi_anggur_ku,2025,5.2.13,Produksi buah-buahan,pertanian,kuintal,BPS-Kementan (Ditjen Hortikultura),284
+ternak_sapi,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,288
+ternak_kerbau,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,288
+ternak_kuda,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,288
+ternak_kambing,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,289
+ternak_domba,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,289
+ternak_babi,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,289
+ternak_ayam_pedaging,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,290
+ternak_ayam_petelur,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,290
+ternak_ayam_buras,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,291
+ternak_itik,2025,5.4.1,Populasi ternak,pertanian,ekor,Dinas Pertanian dan Ketahanan Pangan Kota Palu,291
+ikan_laut_ton,2025,5.5.1,Produksi perikanan laut,perikanan,ton,Dinas Pertanian dan Ketahanan Pangan Kota Palu,292
+ikan_laut_nilai,2025,5.5.2,Nilai produksi perikanan laut,perikanan,rupiah (lihat catatan),Dinas Pertanian dan Ketahanan Pangan Kota Palu,293
+ikan_darat_ton,2025,5.5.3,Produksi perikanan darat,perikanan,ton,Dinas Pertanian dan Ketahanan Pangan Kota Palu,294
+ikan_darat_nilai_rp,2025,5.5.4,Nilai produksi perikanan darat,perikanan,rupiah,Dinas Pertanian dan Ketahanan Pangan Kota Palu,295
+ikm_n,2025,6.1.6,Industri kecil menengah dan tenaga kerja,ekonomi,,Disperindag Kota Palu,308
+ikm_tenaga_kerja,2025,6.1.6,Industri kecil menengah dan tenaga kerja,ekonomi,,Disperindag Kota Palu,308
+jalan_baik_km,2025,8.1.1,Panjang jalan menurut kondisi,infrastruktur,km,Dinas PU Kota Palu,336
+jalan_sedang_km,2025,8.1.1,Panjang jalan menurut kondisi,infrastruktur,km,Dinas PU Kota Palu,336
+jalan_rusak_ringan_km,2025,8.1.1,Panjang jalan menurut kondisi,infrastruktur,km,Dinas PU Kota Palu,336
+jalan_rusak_berat_km,2025,8.1.1,Panjang jalan menurut kondisi,infrastruktur,km,Dinas PU Kota Palu,336
+proyek_konstruksi_n,2025,8.1.3,Proyek konstruksi tercatat,infrastruktur,proyek,Dinas PU Kota Palu dan LPSE,339
+proyek_konstruksi_nilai,2025,8.1.4,Nilai proyek konstruksi tercatat,infrastruktur,lihat catatan,Dinas PU Kota Palu,340
+menara_telekomunikasi,2025,8.2.1,Menara telekomunikasi,infrastruktur,menara,Diskominfo Kota Palu,345
+kel_ada_kantor_pos,2025,8.2.3,Jumlah kelurahan yang memiliki kantor pos dan ekspedisi,infrastruktur,kelurahan,"BPS, Podes",347
+kel_ada_pos_keliling,2025,8.2.3,Jumlah kelurahan yang memiliki kantor pos dan ekspedisi,infrastruktur,kelurahan,"BPS, Podes",347
+kel_ada_ekspedisi_swasta,2025,8.2.3,Jumlah kelurahan yang memiliki kantor pos dan ekspedisi,infrastruktur,kelurahan,"BPS, Podes",347
+kantor_pos_pembantu,2025,8.2.4,Kantor pos pembantu,infrastruktur,unit,PT Pos Indonesia Cabang Palu,348
+koperasi_aktif,2025,9.1.1,Koperasi aktif,ekonomi,unit,"Dinas Koperasi, UMKM dan Tenaga Kerja Kota Palu",361
+minimarket_swalayan,2025,11.1,Sarana perdagangan,ekonomi,unit,"BPS, Podes",401
+restoran_rumah_makan,2025,11.1,Sarana perdagangan,ekonomi,unit,"BPS, Podes",401
+pasar_bangunan_permanen,2025,11.3,Pasar menurut jenis bangunan,ekonomi,unit,"BPS, Podes",403
+pasar_semi_permanen,2025,11.3,Pasar menurut jenis bangunan,ekonomi,unit,"BPS, Podes",403
+pasar_tanpa_bangunan,2025,11.3,Pasar menurut jenis bangunan,ekonomi,unit,"BPS, Podes",403

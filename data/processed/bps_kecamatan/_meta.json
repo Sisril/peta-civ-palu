@@ -1,0 +1,22 @@
+{
+ "dibuat": "2026-11-26",
+ "skrip": "scripts/ekstrak_bps_dalam_angka.py",
+ "sumber": "data/raw/bps/BPS7271-kota_palu_dalam_angka_2026.pdf (BPS Kota Palu, Kota Palu Dalam Angka 2026)",
+ "unit": "kecamatan (8) + baris total Kota Palu",
+ "jumlah_tabel": 51,
+ "jumlah_indikator": 214,
+ "jumlah_baris_long": 3701,
+ "kunci_gabung": {
+  "kecamatan_kode": "nama kecamatan huruf besar, sama dengan kolom `kecamatan` di data/processed/h3/h3_r8_palu.csv dan NAMA_KEC di batas_kecamatan.geojson",
+  "kode_kecamatan": "NO_KEC (BNPB/Kemendagri), hanya di GeoJSON"
+ },
+ "label_kualitas": "terukur (angka resmi/administratif per kecamatan, disalin apa adanya dari buku). Tidak ada nilai yang diturunkan atau ditebak.",
+ "angka_kelurahan": "tidak ada. Buku kota hanya menyajikan per kecamatan; penduduk per kelurahan ada di buku Kecamatan Dalam Angka",
+ "konvensi_nilai": {"-": 0, "... / …": "NA (tidak tersedia)", "sel kosong": "NA"},
+ "pemeriksaan": {
+  "cek_total_kota.csv": "13 indikator: jumlah 8 kecamatan != total di buku (kesalahan di buku, sudah dicek dengan gambar halaman)",
+  "cek_negeri_swasta.csv": "10 baris: negeri + swasta != total di buku",
+  "log_ekstraksi.txt": "sel kosong dan baris total yang tidak dicetak"
+ },
+ "dikecualikan": ["tempat ibadah dan jemaah haji (aturan proyek: tanpa lensa agama)", "perceraian, KB, disabilitas, biofarmaka, tanaman hias", "tabel yang hanya tingkat kota (PDRB, inflasi, hotel, restoran, listrik)", "bidang tanah bersertifikat (semua sel '...')", "tindak pidana (per Polsek, bukan kecamatan)"]
+}

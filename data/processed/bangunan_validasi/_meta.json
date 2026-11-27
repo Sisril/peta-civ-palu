@@ -1,0 +1,85 @@
+{
+ "dibuat": "2026-11-26",
+ "resolusi_h3": 8,
+ "jumlah_sel": 603,
+ "total": {
+  "bangunan_n": 128179,
+  "gob_n": 153699,
+  "gob_n_semua": 200854,
+  "ovt_n": 181045,
+  "ovt_osm_n": 131892,
+  "ovt_ml_n": 49153,
+  "ovt_osm_hilang_n": 3732,
+  "bangunan_ref_n": 177332,
+  "bangunan_bobot_n": 171827
+ },
+ "rasio_kota": {
+  "osm_gob": 0.834,
+  "osm_gob_semua": 0.638,
+  "osm_ref": 0.723
+ },
+ "sel_per_kelas": {
+  "sedikit bangunan": 371,
+  "kurang": 142,
+  "sedang": 88,
+  "lengkap": 2
+ },
+ "bangunan_di_sel_per_kelas": {
+  "kurang": 59491,
+  "lengkap": 3622,
+  "sedang": 112468,
+  "sedikit bangunan": 1751
+ },
+ "sel_perlu_cek_citra": [
+  "8868d04b49fffff",
+  "8868d0596dfffff",
+  "8868d05981fffff",
+  "8868d05983fffff",
+  "8868d05985fffff",
+  "8868d05987fffff",
+  "8868d059a1fffff",
+  "8868d059a3fffff",
+  "8868d059a5fffff",
+  "8868d059a7fffff",
+  "8868d059a9fffff",
+  "8868d059adfffff",
+  "8868d059b1fffff",
+  "8868d059b5fffff",
+  "8868d059bdfffff",
+  "8868d059e7fffff",
+  "8868d296d1fffff",
+  "8868d296d3fffff",
+  "8868d296dbfffff",
+  "8868d296ddfffff",
+  "8868d62687fffff",
+  "8868d62c99fffff",
+  "8868d62c9dfffff",
+  "8868d62cb9fffff"
+ ],
+ "parameter": {
+  "gob_confidence_min": 0.74,
+  "min_bangunan_rujukan": 50,
+  "ambang_kurang": 0.7,
+  "ambang_sedang": 0.9,
+  "kelurahan_likuefaksi_2018": [
+   "PETOBO",
+   "BALAROA"
+  ]
+ },
+ "sumber": {
+  "osm": "data/processed/h3/h3_r8_palu.geojson kolom bangunan_n (snapshot Overpass 2026-11-26)",
+  "google_open_buildings": "data/raw/google_open_buildings/gob_v3_palu.csv.gz (v3, citra s.d. 2023)",
+  "overture": "data/raw/overture/overture_buildings_palu.csv.gz (rilis 2026-11-18.0)"
+ },
+ "label_kualitas": {
+  "bangunan_n": "terukur, tidak lengkap (OSM; ~72% dari rujukan, tidak merata)",
+  "gob_n": "terukur (deteksi ML)",
+  "ovt_n": "terukur (gabungan)",
+  "bangunan_ref_n": "terukur (gabungan OSM + ML)",
+  "bangunan_bobot_n": "diturunkan",
+  "rasio_osm_gob": "diturunkan",
+  "rasio_osm_ref": "diturunkan",
+  "kelengkapan_osm": "diturunkan",
+  "perlu_cek_citra": "diturunkan"
+ }
+}

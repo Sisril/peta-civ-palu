@@ -1,0 +1,12 @@
+{
+  "dibuat": "2026-11-27",
+  "skrip": "scripts/build_transpalu.py",
+  "label": "diturunkan",
+  "sumber": "Poster 'Rute Terbaru Bus Trans Palu' Diskominfosantik Kota Palu (PDF 10 hlm, file pengguna RUTE-TERBARU-BUS-TRANSPALU-2026-1.pdf)",
+  "jaringan_jalan": "OpenStreetMap (ODbL), data/raw/osm/osm_jalan.json",
+  "rute": 18,
+  "nama_jalan_tidak_ditemukan": [
+    "L. Gadi"
+  ],
+  "tidak_terlewati": []
+}

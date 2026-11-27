@@ -1,0 +1,42 @@
+{
+ "dibuat": "2026-11-26",
+ "sumber": {
+  "dataset": "Overture Maps Foundation, tema places, tipe place",
+  "rilis": "2026-11-18.0",
+  "url": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=places/type=place/",
+  "lisensi": "CDLA-Permissive-2.0 (atribusi: Overture Maps Foundation; data sumber terutama Meta)",
+  "penyedia_record": {
+   "Overture": 8880,
+   "meta": 8829,
+   "Uberall": 26,
+   "Foursquare": 16,
+   "Microsoft": 15,
+   "AllThePlaces": 7
+  }
+ },
+ "poi_dalam_bbox": 9655,
+ "poi_dalam_kota": 8880,
+ "poi_confidence_ge_ambang": 5876,
+ "ambang_confidence": 0.5,
+ "poi_per_kelompok_yakin": {
+  "usaha": 3758,
+  "layanan_publik": 1322,
+  "lainnya": 796
+ },
+ "sel_dengan_usaha": 167,
+ "jumlah_sel": 603,
+ "spearman_usaha_vs_bangunan_osm": 0.764,
+ "usaha_per_kecamatan": {
+  "PALU TIMUR": 1087,
+  "MANTIKULORE": 817,
+  "PALU SELATAN": 719,
+  "PALU BARAT": 564,
+  "TATANGA": 258,
+  "ULUJADI": 188,
+  "PALU UTARA": 80,
+  "TAWAELI": 45
+ },
+ "label_kualitas": {
+  "semua kolom": "proksi"
+ }
+}

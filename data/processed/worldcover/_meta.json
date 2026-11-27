@@ -1,0 +1,39 @@
+{
+ "dibuat": "2026-11-26",
+ "resolusi_h3": 8,
+ "jumlah_sel": 603,
+ "sumber": {
+  "produk": "ESA WorldCover 10 m 2021 v200",
+  "ubin": [
+   "S03E117",
+   "S03E120"
+  ],
+  "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_<ubin>_Map.tif",
+  "lisensi": "CC BY 4.0",
+  "file_potongan": "data/raw/worldcover/worldcover_2021_v200_palu.tif",
+  "piksel_dalam_kota": 4169192
+ },
+ "persen_kelas_seluruh_kota": {
+  "Tutupan pohon": 63.5,
+  "Padang rumput": 20.57,
+  "Lahan terbangun": 14.17,
+  "Lahan terbuka/vegetasi jarang": 1.22,
+  "Lahan pertanian": 0.36,
+  "Badan air permanen": 0.17,
+  "Lahan basah herba": 0.0,
+  "Semak belukar": 0.0
+ },
+ "jumlah_sel_per_medan": {
+  "Hutan": 394,
+  "Kota": 88,
+  "Sabana": 60,
+  "Pinggiran kota": 57,
+  "Tanah gersang": 3,
+  "Perairan": 1
+ },
+ "label_kualitas": {
+  "wc_pct_*": "terukur",
+  "wc_kelas_dominan": "diturunkan",
+  "medan": "diturunkan"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "dibuat": "2026-11-26",
+ "resolusi_h3": 8,
+ "jumlah_sel": 603,
+ "sumber": {
+  "produk": "DEMNAS v1.0 (Badan Informasi Geospasial)",
+  "portal": "https://tanahair.indonesia.go.id/portal-web/unduh/demnas",
+  "ubin": [
+   "DEMNAS_2015-321_v1.0.tif",
+   "DEMNAS_2015-322_v1.0.tif",
+   "DEMNAS_2015-323_v1.0.tif",
+   "DEMNAS_2015-324_v1.0.tif",
+   "DEMNAS_2015-341_v1.0.tif",
+   "DEMNAS_2015-342_v1.0.tif",
+   "DEMNAS_2115-111_v1.0.tif",
+   "DEMNAS_2115-113_v1.0.tif",
+   "DEMNAS_2115-131_v1.0.tif"
+  ],
+  "resolusi_derajat": 7.498500299940011e-05,
+  "resolusi_m_kira": 8.3,
+  "piksel_dalam_kota": 5149277,
+  "catatan": "file tanpa CRS tertulis, dianggap EPSG:4326; tinggi terhadap geoid (EGM2008 menurut metadata portal)",
+  "metadata_ubin_portal": {
+   "skala": "1:25.000",
+   "tahun_buat": "2013",
+   "sumber_data": "IFSAR Tahun 2003, EGM 2008 + SKL Tahun 2013",
+   "metode": "Stereoplotting",
+   "ket": "Tersedia Masspoint",
+   "dibaca_dari": "https://tanahair.indonesia.go.id/portal-web/demnas.json (26 Nov 2026)"
+  },
+  "diunduh": "2026-11-26, akun Ina-Geoportal pengguna"
+ },
+ "elevasi_kota": {
+  "min": -3.2,
+  "median": 230.9,
+  "maks": 1889.1
+ },
+ "jumlah_sel_per_relief": {
+  "Bukit": 268,
+  "Datar": 232,
+  "Gunung": 103
+ },
+ "silang_medan_relief": {
+  "Hutan": {
+   "Bukit": 242,
+   "Datar": 49,
+   "Gunung": 103
+  },
+  "Kota": {
+   "Datar": 88
+  },
+  "Perairan": {
+   "Datar": 1
+  },
+  "Pinggiran kota": {
+   "Bukit": 6,
+   "Datar": 51
+  },
+  "Sabana": {
+   "Bukit": 19,
+   "Datar": 41
+  },
+  "Tanah gersang": {
+   "Bukit": 1,
+   "Datar": 2
+  }
+ },
+ "label_kualitas": {
+  "elev_*, lereng_*, relief_m": "terukur (lereng: diturunkan dari DEM)",
+  "relief": "diturunkan"
+ }
+}

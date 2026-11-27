@@ -1,0 +1,64 @@
+{
+  "dibuat": "2026-11-26",
+  "skrip": "scripts/build_skor_game.py",
+  "sel": 603,
+  "hutan_ambang": {
+    "utama": 50,
+    "sisa": 30
+  },
+  "label_kualitas": {
+    "medan": "diturunkan",
+    "relief": "diturunkan",
+    "food": "diturunkan",
+    "production": "diturunkan",
+    "gold": "proksi",
+    "risiko": "diturunkan"
+  },
+  "sebaran": {
+    "medan": {
+      "Hutan": 306,
+      "Kebun campur": 88,
+      "Kota": 88,
+      "Perairan": 1,
+      "Pinggiran kota": 57,
+      "Sabana": 60,
+      "Tanah gersang": 3
+    },
+    "food": {
+      "0": 105,
+      "1": 308,
+      "2": 183,
+      "3": 7
+    },
+    "production": {
+      "0": 24,
+      "1": 63,
+      "2": 400,
+      "3": 66,
+      "4": 50
+    },
+    "gold": {
+      "0": 300,
+      "1": 180,
+      "2": 68,
+      "3": 46,
+      "4": 9
+    },
+    "risiko_label": {
+      "Aman": 87,
+      "Rendah": 28,
+      "Sedang": 132,
+      "Tinggi": 356
+    }
+  },
+  "masukan": [
+    "h3/h3_r8_palu.csv",
+    "ekonomi_overture/ekonomi_overture_h3_r8.csv",
+    "viirs/viirs_h3_r8_palu.csv",
+    "worldcover/worldcover_h3_r8_palu.csv",
+    "demnas/demnas_h3_r8_palu.csv",
+    "bangunan_validasi/bangunan_validasi_h3_r8.csv",
+    "penduduk/h3_r8_penduduk.csv",
+    "bps_kecamatan/bps_kecamatan_terbaru.csv"
+  ]
+}

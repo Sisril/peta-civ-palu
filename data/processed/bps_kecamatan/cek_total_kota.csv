@@ -1,0 +1,14 @@
+tabel,indikator,tahun,jumlah_8_kecamatan,total_di_buku,selisih
+4.1.1,tk_guru_negeri,2025/2026,119.0,114.0,5.0
+4.1.1,tk_sekolah_negeri,2025/2026,14.0,15.0,-1.0
+4.1.1,tk_sekolah_total,2025/2026,179.0,169.0,10.0
+4.1.4,mi_murid_swasta,2024/2025,3115.0,3079.0,36.0
+4.2.1,kel_ada_polindes,2023,3.0,2.0,1.0
+4.2.1,kel_ada_polindes,2024,3.0,2.0,1.0
+4.2.1,kel_ada_polindes,2025,3.0,2.0,1.0
+5.5.1,ikan_laut_ton,2021,1119.3,997.3,122.0
+5.5.1,ikan_laut_ton,2022,1864.6,1119.0,745.6
+5.5.2,ikan_laut_nilai,2021,47749000000.0,40083500.0,47708916500.0
+5.5.2,ikan_laut_nilai,2022,94145015000.0,45117000.0,94099898000.0
+5.5.2,ikan_laut_nilai,2023,75844500000.0,50647452.0,75793852548.0
+8.2.4,kantor_pos_pembantu,2025,7.0,6.0,1.0

@@ -1,0 +1,160 @@
+koridor,arah,jenis,nama_poster,nama_osm,status
+1,pergi,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+1,pergi,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+1,pergi,jalan,Gatot Subroto,Jalan Gatot Subroto,dilewati
+1,pergi,jalan,Sultan Hasanuddin II,Jalan Sultan Hasanuddin,dilewati
+1,pergi,jalan,Sudirman,Jalan Jenderal Sudirman,dilewati
+1,pergi,jalan,Sam Ratulangi,Jalan Sam Ratulangi,dilewati
+1,pergi,jalan,Yos Sudarso,Jalan Yos Sudarso,dilewati
+1,pergi,jalan,R.E. Martadinata,Jalan R.E. Martadinata,dilewati
+1,pergi,jalan,L. Gadi,,tidak ditemukan di OSM
+1,pergi,tempat,Terminal Mamboro,Overture 'Terminal Mamboro Kota Palu',titik
+1,pergi,jalan,Trans Sulawesi (utara),Jalan Trans Sulawesi; Jalan Tollitoli-Palu; Jalan Kebonsari Tawaeli,dilewati
+1,pergi,tempat,Pelabuhan Pantoloan,Overture 'Port Of Pantoloan' / PT Pelindo Cab. Pantoloan,titik
+1,pulang,tempat,Pelabuhan Pantoloan,Overture 'Port Of Pantoloan' / PT Pelindo Cab. Pantoloan,titik
+1,pulang,jalan,Trans Sulawesi (utara),Jalan Trans Sulawesi; Jalan Tollitoli-Palu; Jalan Kebonsari Tawaeli,dilewati
+1,pulang,tempat,Terminal Mamboro,Overture 'Terminal Mamboro Kota Palu',titik
+1,pulang,jalan,L. Gadi,,tidak ditemukan di OSM
+1,pulang,jalan,R.E. Martadinata,Jalan R.E. Martadinata,dilewati
+1,pulang,jalan,Yos Sudarso,Jalan Yos Sudarso,dilewati
+1,pulang,jalan,Sam Ratulangi,Jalan Sam Ratulangi,dilewati
+1,pulang,jalan,Sudirman,Jalan Jenderal Sudirman,dilewati
+1,pulang,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+1,pulang,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+2A,pergi,tempat,Balai Kota,Overture 'Balai Kota Timur',titik
+2A,pergi,jalan,M. Yamin,Jalan Profesor Mohamad Yamin,dilewati
+2A,pergi,jalan,R.A. Kartini,Jalan Kartini,dilewati
+2A,pergi,jalan,W. Monginsidi,Jalan Wolter Monginsidi,dilewati
+2A,pergi,jalan,Hasanuddin II,Jalan Sultan Hasanuddin,dilewati
+2A,pergi,jalan,Sudirman,Jalan Jenderal Sudirman,dilewati
+2A,pergi,jalan,H. Hayun,Jalan Haji Hayun,dilewati
+2A,pergi,jalan,Kimaja,Jalan Kimaja,dilewati
+2A,pergi,jalan,Wahid Hasyim,Jalan Wahid Hazyim,dilewati
+2A,pergi,jalan,Djaelangkara,Jalan Jaelangkara,dilewati
+2A,pergi,jalan,W.R. Supratman,Jalan W.R. Supratman,dilewati
+2A,pergi,tempat,Kangkung,Overture 'Hisana Kangkung' (nama kawasan),titik
+2A,pergi,tempat,Palola,Overture 'Warung Palola' (nama kawasan),titik
+2A,pergi,jalan,Kunduri,Jalan Kunduri,dilewati
+2A,pergi,tempat,Pasar Manonda,Overture 'Pasar INPRES MANONDA',titik
+2A,pulang,tempat,Pasar Manonda,Overture 'Pasar INPRES MANONDA',titik
+2A,pulang,jalan,Kunduri,Jalan Kunduri,dilewati
+2A,pulang,jalan,Kemiri,Jalan Kemiri,dilewati
+2A,pulang,jalan,Sis Aljufri,Jalan Sis Aljufri,dilewati
+2A,pulang,jalan,Gajah Mada,Jalan Gajah Mada,dilewati
+2A,pulang,jalan,Hasanuddin I,Jalan Hasanuddin I,dilewati
+2A,pulang,jalan,Sudirman,Jalan Jenderal Sudirman,dilewati
+2A,pulang,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+2A,pulang,jalan,Juanda,Jalan Insinyur Haji Juanda,dilewati
+2A,pulang,jalan,Veteran,Jalan Veteran; Jalan Veteran I,dilewati
+2A,pulang,tempat,Balai Kota,Overture 'Balai Kota Timur',titik
+2B,pergi,tempat,Balai Kota,Overture 'Balai Kota Timur',titik
+2B,pergi,jalan,Veteran,Jalan Veteran; Jalan Veteran I,dilewati
+2B,pergi,jalan,Bulu Masomba,Jalan Bulu Masomba,dilewati
+2B,pergi,jalan,Bulili,Jalan Bulili,dilewati
+2B,pergi,jalan,Kebun Sari,Jalan Kebun Sari,dilewati
+2B,pergi,tempat,Huntap Petobo,PERKIRAAN: ujung timur Jalan Kebun Sari OSM; lokasi huntap belum dicek,titik
+2B,pulang,tempat,Huntap Petobo,PERKIRAAN: ujung timur Jalan Kebun Sari OSM; lokasi huntap belum dicek,titik
+2B,pulang,jalan,Kebun Sari,Jalan Kebun Sari,dilewati
+2B,pulang,jalan,Bulili,Jalan Bulili,dilewati
+2B,pulang,jalan,Bulu Masomba,Jalan Bulu Masomba,dilewati
+2B,pulang,jalan,Veteran,Jalan Veteran; Jalan Veteran I,dilewati
+2B,pulang,tempat,Balai Kota,Overture 'Balai Kota Timur',titik
+2C,pergi,tempat,Terminal Mamboro,Overture 'Terminal Mamboro Kota Palu',titik
+2C,pergi,jalan,L. Gadi,,tidak ditemukan di OSM
+2C,pergi,jalan,Soekarno Hatta,Jalan Soekarno-Hatta,dilewati
+2C,pergi,tempat,Universitas Tadulako,PERKIRAAN: kampus Untad Bumi Tadulako Tondo,titik
+2C,pergi,jalan,Untad 1,Jalan Untad I,dilewati
+2C,pergi,tempat,Bumi Roviega,Overture 'BTN Bumi Roviga',titik
+2C,pergi,jalan,Soekarno Hatta,Jalan Soekarno-Hatta,dilewati
+2C,pergi,jalan,Sisingamangaraja,Jalan Sisingamangaraja,dilewati
+2C,pergi,jalan,Veteran,Jalan Veteran; Jalan Veteran I,dilewati
+2C,pergi,tempat,Balai Kota,Overture 'Balai Kota Timur',titik
+2C,pulang,tempat,Balai Kota,Overture 'Balai Kota Timur',titik
+2C,pulang,jalan,Veteran,Jalan Veteran; Jalan Veteran I,dilewati
+2C,pulang,jalan,Sisingamangaraja,Jalan Sisingamangaraja,dilewati
+2C,pulang,jalan,Soekarno Hatta,Jalan Soekarno-Hatta,dilewati
+2C,pulang,jalan,Untad 1,Jalan Untad I,dilewati
+2C,pulang,tempat,Bumi Roviega,Overture 'BTN Bumi Roviga',titik
+2C,pulang,tempat,Universitas Tadulako,PERKIRAAN: kampus Untad Bumi Tadulako Tondo,titik
+2C,pulang,jalan,Soekarno Hatta,Jalan Soekarno-Hatta,dilewati
+2C,pulang,jalan,L. Gadi,,tidak ditemukan di OSM
+2C,pulang,tempat,Terminal Mamboro,Overture 'Terminal Mamboro Kota Palu',titik
+3A,pergi,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+3A,pergi,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+3A,pergi,jalan,Gatot Subroto,Jalan Gatot Subroto,dilewati
+3A,pergi,jalan,Soeprapto,Jalan Latjen Soeprapto,dilewati
+3A,pergi,jalan,Tombolotutu,Jalan Tombolotutu,dilewati
+3A,pergi,jalan,Sisingamangaraja,Jalan Sisingamangaraja,dilewati
+3A,pergi,jalan,M. Yamin,Jalan Profesor Mohamad Yamin,dilewati
+3A,pergi,jalan,Dewi Sartika,Jalan Dewi Sartika,dilewati
+3A,pergi,jalan,Karanjalemba,Jalan Karanja Lemba,dilewati
+3A,pulang,jalan,Karanjalemba,Jalan Karanja Lemba,dilewati
+3A,pulang,jalan,Towua,Jalan Towua,dilewati
+3A,pulang,jalan,Emmy Saelan,Jalan Emy Saelan,dilewati
+3A,pulang,jalan,W. Monginsidi,Jalan Wolter Monginsidi,dilewati
+3A,pulang,jalan,Hasanuddin II,Jalan Sultan Hasanuddin,dilewati
+3A,pulang,jalan,Sudirman,Jalan Jenderal Sudirman,dilewati
+3A,pulang,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+3A,pulang,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+3B,pergi,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+3B,pergi,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+3B,pergi,jalan,Gatot Subroto,Jalan Gatot Subroto,dilewati
+3B,pergi,jalan,W. Monginsidi,Jalan Wolter Monginsidi,dilewati
+3B,pergi,jalan,Emmy Saelan,Jalan Emy Saelan,dilewati
+3B,pergi,jalan,Towua,Jalan Towua,dilewati
+3B,pergi,jalan,Karanjalemba,Jalan Karanja Lemba,dilewati
+3B,pulang,jalan,Karanjalemba,Jalan Karanja Lemba,dilewati
+3B,pulang,jalan,Dewi Sartika,Jalan Dewi Sartika,dilewati
+3B,pulang,jalan,M. Yamin,Jalan Profesor Mohamad Yamin,dilewati
+3B,pulang,jalan,Sisingamangaraja,Jalan Sisingamangaraja,dilewati
+3B,pulang,jalan,Tombolotutu,Jalan Tombolotutu,dilewati
+3B,pulang,jalan,Soeprapto,Jalan Latjen Soeprapto,dilewati
+3B,pulang,tempat,Cik Ditiro,Overture POI di Jl Cik Ditiro (jalan tidak bernama di OSM),titik
+3B,pulang,jalan,Chairil Anwar,Jalan Chairil Anwar,dilewati
+3B,pulang,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+3B,pulang,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+4A,pergi,tempat,Terminal Tipo,OSM amenity=bus_station 'Terminal Tipe C Tipo',titik
+4A,pergi,jalan,Malonda,Jalan Malonda,dilewati
+4A,pergi,jalan,Munif Rahman,Jalan Munif Rahman,dilewati
+4A,pergi,jalan,Gawalise,Jalan Gawalise,dilewati
+4A,pergi,jalan,Padanjakaya,Jalan Padanjakaya,dilewati
+4A,pergi,jalan,I Gusti Ngurah Rai,Jalan I Gusti Ngurah Rai,dilewati
+4A,pergi,jalan,Basuki Rahmat,Jalan Basuki Rahmat,dilewati
+4A,pergi,jalan,Abd. Rahman Saleh,Jalan Abdul Rahman Saleh,dilewati
+4A,pergi,tempat,Bandara MSA,Overture 'Bandar Udara Mutiara',titik
+4A,pulang,tempat,Bandara MSA,Overture 'Bandar Udara Mutiara',titik
+4A,pulang,jalan,Abd. Rahman Saleh,Jalan Abdul Rahman Saleh,dilewati
+4A,pulang,jalan,Basuki Rahmat,Jalan Basuki Rahmat,dilewati
+4A,pulang,jalan,I Gusti Ngurah Rai,Jalan I Gusti Ngurah Rai,dilewati
+4A,pulang,jalan,Padanjakaya,Jalan Padanjakaya,dilewati
+4A,pulang,jalan,Gawalise,Jalan Gawalise,dilewati
+4A,pulang,jalan,Munif Rahman,Jalan Munif Rahman,dilewati
+4A,pulang,jalan,Malonda,Jalan Malonda,dilewati
+4A,pulang,tempat,Terminal Tipo,OSM amenity=bus_station 'Terminal Tipe C Tipo',titik
+4B,pergi,tempat,Terminal Tipo,OSM amenity=bus_station 'Terminal Tipe C Tipo',titik
+4B,pergi,jalan,Malonda,Jalan Malonda,dilewati
+4B,pergi,jalan,Diponegoro,Jalan Diponegoro,dilewati
+4B,pergi,jalan,Imam Bonjol,Jalan Imam Bonjol,dilewati
+4B,pergi,jalan,Gajah Mada,Jalan Gajah Mada,dilewati
+4B,pergi,jalan,Hasanuddin I,Jalan Hasanuddin I,dilewati
+4B,pergi,jalan,Sudirman,Jalan Jenderal Sudirman,dilewati
+4B,pergi,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+4B,pergi,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+4B,pulang,tempat,Taman GOR,OSM leisure=park 'Taman GOR',titik
+4B,pulang,jalan,Moh. Hatta,Jalan Mohammad Hatta,dilewati
+4B,pulang,jalan,Gatot Subroto,Jalan Gatot Subroto,dilewati
+4B,pulang,tempat,Cik Ditiro,Overture POI di Jl Cik Ditiro (jalan tidak bernama di OSM),titik
+4B,pulang,jalan,H. Hayun,Jalan Haji Hayun,dilewati
+4B,pulang,jalan,Kimaja,Jalan Kimaja,dilewati
+4B,pulang,jalan,Wahid Hasyim,Jalan Wahid Hazyim,dilewati
+4B,pulang,jalan,Diponegoro,Jalan Diponegoro,dilewati
+4B,pulang,jalan,Malonda,Jalan Malonda,dilewati
+4B,pulang,tempat,Terminal Tipo,OSM amenity=bus_station 'Terminal Tipe C Tipo',titik
+4C,pergi,tempat,Terminal Tipo,OSM amenity=bus_station 'Terminal Tipe C Tipo',titik
+4C,pergi,jalan,Malonda,Jalan Malonda,dilewati
+4C,pergi,jalan,Trans Sulawesi (barat),Jalan Trans Palu-Donggala,dilewati
+4C,pergi,tempat,Watusampu,Overture 'SD Inpres Watusampu' (batas Palu-Donggala),titik
+4C,pulang,tempat,Watusampu,Overture 'SD Inpres Watusampu' (batas Palu-Donggala),titik
+4C,pulang,jalan,Trans Sulawesi (barat),Jalan Trans Palu-Donggala,dilewati
+4C,pulang,jalan,Malonda,Jalan Malonda,dilewati
+4C,pulang,tempat,Terminal Tipo,OSM amenity=bus_station 'Terminal Tipe C Tipo',titik

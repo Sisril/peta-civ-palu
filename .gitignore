@@ -1,0 +1,23 @@
+# Data mentah (~205 MB) tidak didistribusikan ulang: DEMNAS (akun Ina-Geoportal),
+# PDF BPS, poster Dishub/Diskominfo, dan file besar lainnya. Lihat README untuk cara mengunduh.
+data/raw/
+
+# Kredensial dan konfigurasi lokal
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.netrc
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistem
+.DS_Store
+Thumbs.db

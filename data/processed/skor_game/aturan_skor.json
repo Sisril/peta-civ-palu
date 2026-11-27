@@ -1,0 +1,94 @@
+{
+  "hutan_ambang": {
+    "utama": 50,
+    "sisa": 30
+  },
+  "kebun_campur": {
+    "aktif": true,
+    "relief": [
+      "Datar",
+      "Bukit"
+    ],
+    "elev_maks_m": 400,
+    "bangunan_min_per_km2": 10
+  },
+  "food": {
+    "dasar_medan": {
+      "Kota": 1,
+      "Pinggiran kota": 1,
+      "Sabana": 2,
+      "Hutan": 1,
+      "Kebun campur": 2,
+      "Ladang": 3,
+      "Rawa pesisir": 1,
+      "Perairan": 1,
+      "Tanah gersang": 0,
+      "Campuran": 1
+    },
+    "bonus_pertanian_wc_pct": 10,
+    "bonus_kebun_bps_pct": null,
+    "bonus_kebun_relief": [
+      "Datar",
+      "Bukit"
+    ],
+    "bonus_pesisir": 1,
+    "penalti_gunung": -1
+  },
+  "production": {
+    "dasar_medan": {
+      "Kota": 1,
+      "Pinggiran kota": 1,
+      "Hutan": 1,
+      "Kebun campur": 1
+    },
+    "bonus_relief": {
+      "Bukit": 1,
+      "Gunung": 1
+    },
+    "bangunan_per_km2": [
+      [
+        300,
+        1
+      ],
+      [
+        1000,
+        2
+      ],
+      [
+        2000,
+        3
+      ]
+    ]
+  },
+  "gold": {
+    "bobot_overture": 0.5,
+    "bobot_viirs": 0.5,
+    "skala": 4,
+    "beda_sumber": 0.4
+  },
+  "risiko": {
+    "bahaya": [
+      "banjir",
+      "banjir_bandang",
+      "gelombang_ekstrim_dan_abrasi",
+      "likuefaksi",
+      "tanah_longsor",
+      "tsunami"
+    ],
+    "bahaya_info": [
+      "cuaca_ekstrim"
+    ],
+    "tinggi": {
+      "mean": 0.667,
+      "pct_tinggi": 25
+    },
+    "sedang": {
+      "mean": 0.333,
+      "pct_tinggi": 5
+    },
+    "rendah": {
+      "mean": 0.1
+    },
+    "berlapis_mean": 0.333
+  }
+}

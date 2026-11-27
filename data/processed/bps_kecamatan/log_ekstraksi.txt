@@ -1,0 +1,6 @@
+1.1.1 p58 Kota Palu: baris tidak ada di halaman
+1.1.2 p60 Kota Palu: sel kosong di buku -> NA pada kolom tinggi_mdpl 2025, jarak_ke_ibukota_km 2025
+4.1.2 p140 Kota Palu: baris tidak ada di halaman
+4.1.10 p162 Tawaeli: sel kosong di buku -> NA pada kolom pt_n_swasta 2025/2026
+5.1.5 p261 Palu Utara: sel kosong di buku -> NA pada kolom lahan_sawah_ha 2025, lahan_pertanian_bukan_sawah_ha 2025, lahan_bukan_pertanian_ha 2025
+5.2.1 p264 Kota Palu: sel kosong di buku -> NA pada kolom panen_petsai_ha 2025

@@ -1,0 +1,38 @@
+{
+ "dibuat": "2026-11-26",
+ "resolusi_h3": 8,
+ "jumlah_sel": 603,
+ "tahun_data": 2025,
+ "total_penduduk": 404381,
+ "total_keluarga": 135997,
+ "sel_berpenduduk": 387,
+ "metode": "dasimetrik per (sel x kecamatan); total kecamatan terjaga",
+ "bobot": "bangunan_bobot_n dari data/processed/bangunan_validasi (OSM + ML Overture; sel perlu_cek_citra = OSM)",
+ "sumber": {
+  "penduduk": "data/raw/sdi/dinas-kependudukan-dan-pencatatan-sipil/jumlah-penduduk-menurut-kecamatan.xlsx (Dukcapil via Satu Data Kota Palu)",
+  "keluarga": "data/raw/sdi/dinas-kependudukan-dan-pencatatan-sipil/jumlah-keluarga.xlsx",
+  "umur": "data/raw/sdi/dinas-kependudukan-dan-pencatatan-sipil/jumlah-penduduk-berdasarkan-kecamatan-dan-kelompok-umur.xlsx",
+  "batas": "data/raw/inarisk/batas_kecamatan.geojson (BNPB)",
+  "bobot": {
+   "file": "data/raw/osm/osm_bangunan.json",
+   "timestamp_osm": "2026-11-26T04:24:08Z",
+   "lisensi": "ODbL",
+   "bangunan_dipakai": 128179
+  },
+  "kisi": "data/processed/h3/h3_r8_palu.csv"
+ },
+ "jiwa_per_bangunan": {
+  "PALU TIMUR": 2.54,
+  "PALU BARAT": 2.74,
+  "PALU SELATAN": 2.71,
+  "PALU UTARA": 2.06,
+  "ULUJADI": 2.35,
+  "TATANGA": 2.9,
+  "TAWAELI": 2.35,
+  "MANTIKULORE": 1.82
+ },
+ "label_kualitas": {
+  "penduduk_2025, keluarga_2025, penduduk_*umur*, jiwa_per_km2": "diturunkan",
+  "penduduk_kecamatan_2025.csv (angka Dukcapil)": "terukur (administratif, per kecamatan)"
+ }
+}

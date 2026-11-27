@@ -1,0 +1,64 @@
+{
+ "dibuat": "2026-11-26",
+ "resolusi_h3": 8,
+ "jumlah_sel": 603,
+ "luas_kota_km2": 356.99,
+ "sumber": {
+  "batas": "data/raw/inarisk/batas_kota.geojson (BNPB)",
+  "bahaya": {
+   "banjir": {
+    "file": "data/raw/inarisk/bahaya_banjir.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 2105
+   },
+   "banjir_bandang": {
+    "file": "data/raw/inarisk/bahaya_banjir_bandang.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 1749
+   },
+   "cuaca_ekstrim": {
+    "file": "data/raw/inarisk/bahaya_cuaca_ekstrim.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 18328
+   },
+   "gelombang_ekstrim_dan_abrasi": {
+    "file": "data/raw/inarisk/bahaya_gelombang_ekstrim_dan_abrasi.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 473
+   },
+   "likuefaksi": {
+    "file": "data/raw/inarisk/bahaya_likuefaksi.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 5491
+   },
+   "multi": {
+    "file": "data/raw/inarisk/bahaya_multi.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 35849
+   },
+   "tanah_longsor": {
+    "file": "data/raw/inarisk/bahaya_tanah_longsor.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 21231
+   },
+   "tsunami": {
+    "file": "data/raw/inarisk/bahaya_tsunami.tif",
+    "piksel_kota": 35871,
+    "piksel_bernilai": 638
+   }
+  },
+  "bangunan": {
+   "file": "data/raw/osm/osm_bangunan.json",
+   "timestamp_osm": "2026-11-26T04:24:08Z",
+   "lisensi": "ODbL",
+   "objek_total": 129735,
+   "objek_dalam_kota": 128179
+  }
+ },
+ "statistik_bahaya": "rerata, maksimum, % piksel >= 0.667; nodata di dalam kota = 0",
+ "label_kualitas": {
+  "bahaya_*": "diturunkan",
+  "bangunan_n": "terukur (kelengkapan OSM belum divalidasi)",
+  "bangunan_per_km2": "diturunkan"
+ }
+}
