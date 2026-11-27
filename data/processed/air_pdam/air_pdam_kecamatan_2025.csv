@@ -1,0 +1,9 @@
+kecamatan,pelanggan_pdam,pemakaian_m3,keluarga,penduduk,pelanggan_per_100_kk,m3_per_pelanggan_bulan,catatan
+PALU BARAT,1372,280029,16183,47342,8.5,17.0,
+TATANGA,3277,626256,18922,57735,17.3,15.9,
+ULUJADI,1165,249909,12615,38917,9.2,17.9,
+PALU SELATAN,511,124728,25410,74331,2.0,20.3,"511 pelanggan untuk kecamatan terpadat kedua: cakupan sangat rendah, perlu dicek ke PDAM"
+PALU TIMUR,4,2825,16027,45627,0.0,58.9,4 pelanggan untuk ~16 rb KK: hampir pasti bukan cakupan nyata; diduga dilayani penyedia lain atau tercatat di kecamatan lain [belum dicek]
+MANTIKULORE,7859,1779489,30427,89826,25.8,18.9,
+PALU UTARA,1173,152568,8567,26496,13.7,10.8,
+TAWAELI,0,0,7846,24107,0.0,,"tercatat '-' di tabel: tidak ada pelanggan PDAM Kota Palu/Uwelino; warga diduga memakai sumur, mata air, atau penyedia lain [belum dicek]"

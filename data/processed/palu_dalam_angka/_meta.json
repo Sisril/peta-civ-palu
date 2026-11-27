@@ -1,0 +1,19 @@
+{
+ "dibuat": "2026-11-27",
+ "skrip": "scripts/build_bps_air_statda.py",
+ "label": "terukur",
+ "tingkat": "kota (bukan per heksagon atau kecamatan); jangan dipakai untuk mewarnai petak",
+ "sumber": "BPS Kota Palu, Statistik Daerah Kota Palu 2025, data 2024",
+ "provinsi": {
+  "uhh_tahun": 70.84,
+  "rls_tahun": 9.04,
+  "ipm": 72.24
+ },
+ "catatan": [
+  "UHH Kota Palu di grafik perbandingan (71,56) berbeda dari UHH di bagian IPM buku yang sama (73,91). Kartu kota memakai 73,91 (komponen IPM 84,12); panel perbandingan memakai seri grafik agar sebanding antar kab/kota.",
+  "IPM Palu di grafik dan teks perbandingan 84,10/84,1, di bagian IPM 84,12.",
+  "Teks buku menyebut IPM terendah Banggai Laut 67,70 dan RLS terendah Morowali 8,00, tetapi label grafik memasangkan 67,7 dengan Banggai Kepulauan dan 8,00 dengan Donggala. Urutan nama di sumbu grafik mungkin tertukar.",
+  "PDRB per kapita Morowali Utara tidak terbaca di grafik (label terpotong).",
+  "PDRB per kapita Palu 2024 di grafik 83,86 juta; teks hlm. 44 menyebut 79,45 juta untuk 2023."
+ ]
+}

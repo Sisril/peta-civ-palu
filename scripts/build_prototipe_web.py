@@ -351,6 +351,12 @@ def main():
         "sungai": garis(OSM / "osm_lahan.json", lambda t: 1 if t.get("waterway") == "river" else None, 0.00015),
         "fasilitas": fasilitas(),
         "transit": transit(),
+        "air": {r.kecamatan: {"pel": int(r.pelanggan_pdam), "m3": int(r.pemakaian_m3), "p100": bersih(r.pelanggan_per_100_kk, 1),
+                              "cat": r.catatan if isinstance(r.catatan, str) else ""}
+                for r in pd.read_csv(sg.P / "air_pdam/air_pdam_kecamatan_2025.csv").itertuples()},
+        "kota": json.loads((sg.P / "palu_dalam_angka/indikator_kota_2024.json").read_text()),
+        "sulteng": {"rows": [{k: bersih(v, 2) for k, v in r.items()} for r in pd.read_csv(sg.P / "palu_dalam_angka/perbandingan_sulteng_2024.csv").to_dict("records")],
+                    **{k: v for k, v in json.loads((sg.P / "palu_dalam_angka/_meta.json").read_text()).items() if k in ("provinsi", "catatan")}},
         "batas_kec": batas(AKAR / "data/raw/inarisk/batas_kecamatan.geojson", "NAMA_KEC"),
         "batas_kota": batas(AKAR / "data/raw/inarisk/batas_kota.geojson", "NAMA_KAB"),
     }

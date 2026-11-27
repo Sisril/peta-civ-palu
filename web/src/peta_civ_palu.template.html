@@ -427,6 +427,7 @@ const LENSES = [
   { id: 'prio', grup: 'Keputusan', nama: 'Zona prioritas', jenis: 'prio', q: 'diturunkan', ket: 'Jumlah kriteria terpenuhi dari yang dipilih di panel Zona prioritas.' },
   { id: 'jauhbus', grup: 'Keputusan', nama: 'Warga jauh dari bus', jenis: 'log', get: (i) => C.jauh_bus[i], stops: ['#1b2a33', '#3d5a73', '#7c8fb0', '#c9a7d6', '#f2e0f5'], max: 4000, unit: 'jiwa > 500 m', q: 'diturunkan', ket: 'Penduduk petak × pangsa bangunan yang lebih dari 500 m dari rute Bus Trans Palu.' },
   { id: 'nonusaha', grup: 'Ekonomi', nama: 'Cahaya tanpa usaha', jenis: 'lin', get: (i) => C.nonusaha[i] > 0 ? C.nonusaha[i] : null, stops: ['#5a4a2a', '#a07a2a', '#e0a83a', '#ffd88a'], min: 0.3, max: 0.9, unit: 'indeks VIIRS', q: 'proksi', ket: 'Petak terang di malam hari (> 5 nW) tanpa satu pun usaha Overture: dugaan tambang (Poboya), galian C (Buluri, Watusampu), huntap, atau lampu jalan. Tidak dihitung ke Gold.' },
+  { id: 'air', grup: 'Layanan', nama: 'Pelanggan PDAM', jenis: 'lin', get: (i) => { const a = DATA.air[C.kec[i]]; return a && C.pop[i] > 0 ? a.p100 : null; }, stops: ['#3a2a22', '#5b5a6a', '#3d7fa6', '#6fc0e0', '#c8f0ff'], min: 0, max: 30, unit: 'pelanggan per 100 KK (kecamatan)', q: 'terukur', ket: 'Pelanggan PDAM Kota Palu dan Uwelino 2025 per kecamatan (BPS, Palu Dalam Angka 2026, Tabel 6.2.6) dibagi keluarga Dukcapil 2025. Satu warna per kecamatan. Angka nol atau hampir nol di Palu Timur dan Tawaeli belum tentu berarti tanpa air bersih: kemungkinan dilayani sumur atau penyedia lain.' },
   { id: 'yakin', grup: 'Data', nama: 'Keyakinan data', jenis: 'yakin', q: 'diturunkan', g: 'linear-gradient(90deg,#3c6b5e,#c9a645,#c8392e)', ket: 'Jumlah catatan kualitas: sel tepi, perlu cek citra, OSM kurang lengkap, dua sumber Gold tidak sepakat.' },
   { id: 'osm', grup: 'Data', nama: 'Kelengkapan OSM', jenis: 'lin', get: (i) => C.b_rasio[i] === null ? null : C.b_rasio[i] * 100, stops: ['#7a2b25', '#c06a32', '#c9b05a', '#6fa26a', '#3d8a7c'], min: 30, max: 100, unit: '% bangunan', q: 'diturunkan', ket: 'Bangunan OSM dibanding rujukan OSM + deteksi ML (Google, Overture).' }
 ];
@@ -855,7 +856,7 @@ function bukaKel(slug, fly) {
       <div class="stack">${riskPop.map((v, j) => `<i style="width:${k.pop ? 100 * v / k.pop : 0}%;background:${RISK[j]}"></i>`).join('')}</div>
       <div class="keys">${riskPop.map((v, j) => `<span><b style="background:${RISK[j]}"></b>${RISK_LBL[j]}: ${kompak(v)}</span>`).join('')}</div>
       <p class="note">Warga menurut level risiko petak tempat tinggalnya. ${nf(k.tinggi_pct)}% warga kelurahan ini tinggal di petak berlevel Tinggi.</p>
-      <div class="kv" style="margin-top:10px">${row('Warga ≤ 500 m dari rute bus', nf(k.bus_pct) + '%', 'diturunkan')}${row('Hunian tetap pascabencana (kecamatan)', nf(B.huntap_n), 'terukur')}${row('Rumah tidak layak huni (kecamatan)', nf(B.rtlh_n), 'terukur')}</div></div>`
+      <div class="kv" style="margin-top:10px">${row('Warga ≤ 500 m dari rute bus', nf(k.bus_pct) + '%', 'diturunkan')}${DATA.air[k.kec] ? row('Pelanggan PDAM per 100 KK (kecamatan)', nf(DATA.air[k.kec].p100, 1), 'terukur') : ''}${row('Hunian tetap pascabencana (kecamatan)', nf(B.huntap_n), 'terukur')}${row('Rumah tidak layak huni (kecamatan)', nf(B.rtlh_n), 'terukur')}</div></div>`
   };
   bukaPanel(`<div class="ph"><button class="x" type="button" id="px" aria-label="Tutup">×</button>
       <div class="eyebrow">Profil kelurahan · Kec. ${esc(title(k.kec))}</div>
@@ -976,7 +977,30 @@ const BANTUAN = `<div class="prose">
   <h3>Spanduk kelurahan</h3><p>Angka di kiri spanduk adalah penduduk. Warnanya menunjukkan keunggulan kelurahan itu: <b style="color:#86c255">Lumbung</b> (Food), <b style="color:#d07a3a">Bengkel</b> (Production), <b style="color:#e3bd55">Pusat dagang</b> (Gold), atau <b style="color:#7fa38f">Alam liar</b> (warga < 500). Klik spanduk untuk membuka profil.</p>
   <h3>Label kualitas</h3><p>${Q('terukur')} dicatat langsung oleh sensor, survei, atau pemetaan. ${Q('diturunkan')} dihitung dari data lain dengan aturan yang dijelaskan di Almanak. ${Q('proksi')} petunjuk tidak langsung; jangan dibaca sebagai angka resmi.</p>
   <h3>Navigasi</h3><p>Seret untuk menggeser, gulir atau cubit untuk memperbesar, klik peta mini untuk melompat. Tekan / untuk mencari. Alamat halaman mengikuti posisi peta, jadi tautan dari tombol Bagikan membuka tempat yang sama.</p></div>`;
+function paluAngka() {
+  const K = DATA.kota, S = DATA.sulteng, pr = S.provinsi;
+  const kart = (k, v, s) => `<div class="card"><div class="k">${k}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
+  const rows = [...S.rows].sort((a, b) => b.ipm - a.ipm);
+  const air = Object.entries(DATA.air).sort((a, b) => b[1].p100 - a[1].p100);
+  return `<h3>Palu dalam angka ${Q('terukur')}</h3>
+  <p class="note" style="margin-top:0">Angka tingkat kota, tahun ${K.tahun_data}. Sengaja tidak dipakai untuk mewarnai petak: satu angka kota tidak menjelaskan perbedaan antarkelurahan.</p>
+  <div class="cards" style="padding:8px 0 4px">${kart('IPM', nf(K.ipm.nilai, 2), `UHH ${nf(K.ipm.uhh_tahun, 2)} th · HLS ${nf(K.ipm.hls_tahun, 2)} · RLS ${nf(K.ipm.rls_tahun, 2)} th · pengeluaran Rp${nf(K.ipm.pengeluaran_disesuaikan_ribu_rp / 1000, 2)} jt/th`)}
+  ${kart('Kemiskinan (P0)', nf(K.kemiskinan.p0_pct, 2) + '%', `${nf(K.kemiskinan.miskin_ribu_jiwa, 2)} rb jiwa · P1 ${nf(K.kemiskinan.p1, 2)} · P2 ${nf(K.kemiskinan.p2, 2)} · garis Rp${nf(K.kemiskinan.garis_kemiskinan_rp_kapita_bulan)}/kapita/bln`)}
+  ${kart('Tenaga kerja', 'TPT ' + nf(K.tenaga_kerja.tpt_pct, 2) + '%', `TPAK ${nf(K.tenaga_kerja.tpak_pct, 2)}%`)}
+  ${kart('Ekonomi', 'Rp' + nf(K.ekonomi.pdrb_adhb_miliar_rp / 1000, 1) + ' T', `PDRB ADHB · tumbuh ${nf(K.ekonomi.pertumbuhan_pct, 2)}% · terbesar: konstruksi ${nf(K.ekonomi.lapangan_usaha_terbesar_pct.Konstruksi, 2)}%`)}</div>
+  <p class="note">Sumber: ${esc(K.sumber)}. Skor Gold dan Production di peta bukan pengganti angka-angka ini.</p>
+  <h3>Palu di antara 13 kabupaten/kota Sulawesi Tengah</h3>
+  <div class="tablewrap"><table><tr><th>Kab/kota</th><th>IPM</th><th>UHH</th><th>RLS</th><th>PDRB/kapita (jt)</th></tr>
+  ${rows.map((r) => `<tr${r.kabkota === 'Kota Palu' ? ' style="color:var(--brass);font-weight:600"' : ''}><td>${esc(r.kabkota)}</td><td>${nf(r.ipm, 1)}</td><td>${nf(r.uhh_tahun, 2)}</td><td>${nf(r.rls_tahun, 2)}</td><td>${r.pdrb_per_kapita_juta_rp === null ? 'tak terbaca' : nf(r.pdrb_per_kapita_juta_rp, 2)}</td></tr>`).join('')}
+  <tr><td>Sulawesi Tengah</td><td>${nf(pr.ipm, 2)}</td><td>${nf(pr.uhh_tahun, 2)}</td><td>${nf(pr.rls_tahun, 2)}</td><td>–</td></tr></table></div>
+  <p class="note">Palu tertinggi di IPM, UHH, dan RLS; PDRB per kapita di bawah Morowali dan Banggai yang ditopang tambang dan migas. Angka dibaca dari grafik Statistik Daerah Kota Palu 2025 (data 2024). Catatan: ${S.catatan.map(esc).join(' ')}</p>
+  <h3>Air PDAM per kecamatan, 2025 ${Q('terukur')}</h3>
+  <div class="tablewrap"><table><tr><th>Kecamatan</th><th>Pelanggan</th><th>per 100 KK</th><th>Pemakaian (m³)</th></tr>
+  ${air.map(([k, a]) => `<tr><td>${esc(title(k))}</td><td>${nf(a.pel)}</td><td>${nf(a.p100, 1)}</td><td>${nf(a.m3)}</td></tr>`).join('')}</table></div>
+  <p class="note">Hanya ${nf(K.air_pdam_2025.pelanggan)} sambungan PDAM untuk seluruh kota, kira-kira 10 per 100 keluarga; sebagian besar warga memakai sumur atau sumber lain yang tidak tercatat di tabel ini. Palu Timur (4 pelanggan) dan Tawaeli (tanpa pelanggan) perlu dicek ke PDAM: angka ini belum tentu berarti tanpa air bersih. Sumber: BPS, Kota Palu Dalam Angka 2026, Tabel 6.2.6.</p>`;
+}
 const ALMANAK = () => { const A = DATA.aturan; return `<div class="prose">
+  ${paluAngka()}
   <h3>Aturan skor</h3><div class="tablewrap"><table>
   <tr><th>Skor</th><th>Rumus</th><th>Label</th></tr>
   <tr><td>Medan</td><td>Kelas berurutan dari persen tutupan WorldCover (terbangun ≥ 40% Kota; pohon ≥ ${A.hutan_ambang.utama}% Hutan; …). Hutan berelief ${A.kebun_campur.relief.join('/')} di bawah ${A.kebun_campur.elev_maks_m} m dengan ≥ ${A.kebun_campur.bangunan_min_per_km2} bangunan/km² menjadi Kebun campur.</td><td>${Q('diturunkan')}</td></tr>

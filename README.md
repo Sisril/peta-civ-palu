@@ -65,6 +65,7 @@ pip install pandas numpy geopandas shapely "h3>=4" rasterio h5py pyarrow openpyx
    python scripts/ekstrak_bps_dalam_angka.py  # tabel BPS per kecamatan
    python scripts/build_transpalu.py          # rute Trans Palu
    python scripts/build_akses.py              # jangkauan bus dan jarak ke fasilitas (butuh shapely, scipy)
+   python scripts/build_bps_air_statda.py     # air PDAM per kecamatan dan indikator kota BPS
    python scripts/build_skor_game.py          # aturan skor Food/Production/Gold/Risiko
    python scripts/build_prototipe_web.py      # menghasilkan web/peta_civ_palu.html
    ```

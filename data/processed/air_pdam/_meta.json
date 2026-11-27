@@ -1,0 +1,11 @@
+{
+ "dibuat": "2026-11-27",
+ "skrip": "scripts/build_bps_air_statda.py",
+ "label": "terukur",
+ "sumber": "BPS Kota Palu, Kota Palu Dalam Angka 2026, Tabel 6.2.6 (PDAM Kota Palu dan PDAM Uwelino), data 2025",
+ "pelanggan": 15361,
+ "pemakaian_m3": 3215804,
+ "keluarga_dukcapil_2025": 135997,
+ "pelanggan_per_100_kk_kota": 11.3,
+ "selisih": "Tabel 6.2.3 mencatat 3.218.804 m3, Tabel 6.2.4/6.2.6 3.215.804 m3 (beda 3.000 m3; diduga salah ketik)"
+}

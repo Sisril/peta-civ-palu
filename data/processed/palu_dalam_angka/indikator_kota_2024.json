@@ -1,0 +1,47 @@
+{
+ "tahun_data": 2024,
+ "sumber": "BPS Kota Palu, Statistik Daerah Kota Palu 2025 (Katalog 1101002.7271)",
+ "ipm": {
+  "nilai": 84.12,
+  "uhh_tahun": 73.91,
+  "hls_tahun": 16.52,
+  "rls_tahun": 11.75,
+  "pengeluaran_disesuaikan_ribu_rp": 15941,
+  "hlm_pdf": 27
+ },
+ "kemiskinan": {
+  "p0_pct": 6.63,
+  "miskin_ribu_jiwa": 26.75,
+  "p1": 0.65,
+  "p2": 0.09,
+  "garis_kemiskinan_rp_kapita_bulan": 658112,
+  "hlm_pdf": 28
+ },
+ "tenaga_kerja": {
+  "tpak_pct": 70.5,
+  "tpt_pct": 5.63,
+  "hlm_pdf": 21
+ },
+ "ekonomi": {
+  "pdrb_adhb_miliar_rp": 32918.74,
+  "pdrb_adhk_miliar_rp": 18768.75,
+  "pertumbuhan_pct": 4.61,
+  "pdrb_per_kapita_2023_juta_rp": 79.45,
+  "hlm_pdf": 44,
+  "lapangan_usaha_terbesar_pct": {
+   "Konstruksi": 17.13,
+   "Administrasi pemerintahan": 13.43,
+   "Perdagangan besar dan eceran": 11.4
+  }
+ },
+ "air_pdam_2025": {
+  "pelanggan": 15361,
+  "air_disalurkan_m3": 3215804,
+  "produksi_menurut_sumber_m3": {
+   "sungai": 1939598,
+   "mata_air": 299111,
+   "air_tanah": 977095
+  },
+  "sumber": "Kota Palu Dalam Angka 2026, Tabel 6.2.4 dan 6.2.6"
+ }
+}
