@@ -1,0 +1,38 @@
+{
+ "dibuat": "2026-11-27",
+ "skrip": "scripts/build_akses.py",
+ "label": "diturunkan",
+ "ambang_bus_m": 500,
+ "bangunan_n": 197703,
+ "warga_dekat_bus": 278762,
+ "warga_jauh_bus": 125621,
+ "pct_warga_dekat_bus": 68.9,
+ "fasilitas": {
+  "kantor": {
+   "OSM": 4,
+   "Overture": 61
+  },
+  "kesehatan": {
+   "OSM": 26,
+   "Overture": 88
+  },
+  "sekolah": {
+   "OSM": 60,
+   "Overture": 138
+  },
+  "spbu": {
+   "OSM": 13,
+   "Overture": 4
+  },
+  "taman": {
+   "OSM": 36,
+   "Overture": 0
+  }
+ },
+ "jenjang_sekolah": {
+  "SD": 92,
+  "SMP": 44,
+  "SMA/SMK": 38,
+  "tidak terbaca": 24
+ }
+}

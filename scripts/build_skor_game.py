@@ -52,6 +52,10 @@ ATURAN = {
     "gold": {
         "bobot_overture": 0.5, "bobot_viirs": 0.5, "skala": 4,   # Gold = round(skala * gabungan)
         "beda_sumber": 0.4,  # |overture - viirs| >= ini -> tanda "dua sumber tidak sepakat"
+        # Cahaya tanpa usaha (27 Nov, tindak lanjut evaluasi): sel terang VIIRS tanpa satu pun usaha
+        # Overture kemungkinan besar tambang, galian C, huntap, atau lampu jalan, bukan ekonomi
+        # dagang. Di sel ini VIIRS tidak ikut Gold; cahayanya ditampilkan terpisah (cahaya_non_usaha).
+        "cahaya_tanpa_usaha": {"viirs_rad_min": 5.0, "usaha_maks": 0},
     },
     "risiko": {
         # bahaya_multi TIDAK dipakai (jenuh). Ambang mengikuti kelas BNPB 0,333 / 0,667.
@@ -185,6 +189,10 @@ def skor(h, A=ATURAN):
     # GOLD: Overture + VIIRS
     G = A["gold"]
     go, gv = h.gold_indeks.fillna(0), h.viirs_indeks.fillna(0)
+    ct = G["cahaya_tanpa_usaha"]
+    non = (h.viirs_rad_rerata.fillna(0) > ct["viirs_rad_min"]) & (h.usaha_n.fillna(0) <= ct["usaha_maks"])
+    o["cahaya_non_usaha"] = np.where(non, gv, 0).round(3)
+    gv = gv.where(~non, 0)
     gab = G["bobot_overture"] * go + G["bobot_viirs"] * gv
     o["gold_gabungan"] = gab.round(3)
     o["gold"] = np.floor(G["skala"] * gab + 0.5).astype(int)
@@ -222,6 +230,8 @@ def skor(h, A=ATURAN):
             t.append("sel tepi (<25% di dalam kota)")
         if bool(h.perlu_cek_citra.iloc[i]) is True:
             t.append("bangunan perlu cek citra")
+        if o.cahaya_non_usaha.iloc[i] > 0:
+            t.append("Gold: cahaya malam tanpa usaha (dugaan tambang/galian C/huntap), tidak dihitung")
         if o.gold_beda_sumber.iloc[i]:
             t.append("Gold: " + o.gold_beda_sumber.iloc[i])
         if isinstance(h.kelengkapan_osm.iloc[i], str) and "rendah" in h.kelengkapan_osm.iloc[i]:

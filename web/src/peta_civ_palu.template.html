@@ -97,6 +97,13 @@ svg#map { width: 100%; height: 100%; display: block; user-select: none; }
 .bus.pilih .r.on .rc { stroke-width: 7.5; }
 .bus .tp circle { fill: #fdf8ea; stroke: #10181d; stroke-width: 2; }
 .bus .tp text { font-family: var(--f-body); font-size: 11px; font-weight: 600; fill: #fdf8ea; paint-order: stroke; stroke: rgba(10,16,20,.9); stroke-width: 3px; pointer-events: none; }
+.crit { display: flex; flex-direction: column; gap: 7px; }
+.crit label { display: flex; gap: 9px; align-items: flex-start; cursor: pointer; font-size: 13px; }
+.crit input { margin-top: 3px; accent-color: #d0642f; }
+.crit small { display: block; color: var(--muted); font-size: 11.5px; }
+.tanya { display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; font-size: 13px; align-items: baseline; }
+.tanya .d { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.tanya small { color: var(--muted); }
 .kor { display: flex; flex-wrap: wrap; gap: 6px; }
 .kor button { min-width: 40px; padding: 5px 8px; border-radius: 4px; border: 2px solid var(--c); background: var(--chrome2); color: var(--fg); font-family: var(--f-display); font-weight: 700; font-size: 15px; cursor: pointer; }
 .kor button[aria-pressed="true"] { background: var(--c); color: #0c151c; }
@@ -285,6 +292,13 @@ svg#map { width: 100%; height: 100%; display: block; user-select: none; }
           <symbol id="i-map" viewBox="0 0 16 16"><path d="M1.5 3.5 5.5 2l5 1.8 4-1.5v10.2l-4 1.5-5-1.8-4 1.5z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 2v10.2M10.5 3.8V14" stroke="currentColor" stroke-width="1.2"/></symbol>
           <symbol id="i-layers" viewBox="0 0 16 16"><path d="M8 1.5 15 5 8 8.5 1 5z" fill="currentColor"/><path d="M1.5 8 8 11.3 14.5 8M1.5 11 8 14.3 14.5 11" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
           <symbol id="i-bus" viewBox="0 0 16 16"><rect x="2.5" y="1.5" width="11" height="11" rx="2" fill="currentColor"/><rect x="4" y="3.2" width="8" height="4" rx=".6" fill="#111d26"/><circle cx="5" cy="10" r="1" fill="#111d26"/><circle cx="11" cy="10" r="1" fill="#111d26"/><path d="M4 12.5v2M12 12.5v2" stroke="currentColor" stroke-width="1.8"/></symbol>
+          <symbol id="i-target" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/></symbol>
+          <symbol id="i-home" viewBox="0 0 16 16"><path d="M1.5 8 8 2l6.5 6M3.5 7v7h3.5v-4h2v4h3.5V7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+          <symbol id="f-klinik" viewBox="-10 -10 20 20"><circle r="7" fill="#f4f0e6" stroke="#8a2c25" stroke-width="1.4"/><path d="M-1.4 -4.5h2.8v3.1h3.1v2.8h-3.1v3.1h-2.8v-3.1h-3.1v-2.8h3.1z" fill="#c43a30"/></symbol>
+          <symbol id="f-sekolah" viewBox="-10 -10 20 20"><circle r="7" fill="#3b5a85" stroke="#e8eef4" stroke-width="1.3"/><path d="M-4 -3h3.6c.6 0 1 .3 1 .8v6.4c0-.4-.4-.7-1-.7H-4zM4 -3H.4c-.6 0-1 .3-1 .8" fill="none" stroke="#f1e7cf" stroke-width="1.1"/><path d="M4 -3v6.5H.6c-.6 0-1 .3-1 .7" fill="none" stroke="#f1e7cf" stroke-width="1.1"/></symbol>
+          <symbol id="f-kantor" viewBox="-10 -10 20 20"><circle r="7" fill="#4a3d63" stroke="#e7dcc0" stroke-width="1.3"/><path d="M-4.5 -1.5 0 -4.6 4.5 -1.5zM-3.6 -.6v3.8M-1.2 -.6v3.8M1.2 -.6v3.8M3.6 -.6v3.8M-4.6 3.6h9.2" fill="#f1e7cf" stroke="#f1e7cf" stroke-width="1"/></symbol>
+          <symbol id="f-taman" viewBox="-10 -10 20 20"><circle r="7" fill="#2f5d33" stroke="#cfe3c9" stroke-width="1.3"/><circle cy="-1.5" r="3.2" fill="#9bd07d"/><path d="M0 1.5v3.5" stroke="#cfe3c9" stroke-width="1.3"/></symbol>
+          <symbol id="f-spbu" viewBox="-10 -10 20 20"><circle r="7" fill="#7a2e22" stroke="#f2d48a" stroke-width="1.3"/><rect x="-3.6" y="-4.2" width="5" height="8.4" rx=".8" fill="#f2d48a"/><rect x="-2.7" y="-3.2" width="3.2" height="2.4" fill="#7a2e22"/><path d="M1.4 -2.5l2 1.4v4.2" fill="none" stroke="#f2d48a" stroke-width="1.1"/></symbol>
           <symbol id="i-pin" viewBox="0 0 16 16"><path d="M8 15s5-5 5-8.5a5 5 0 0 0-10 0C3 10 8 15 8 15z" fill="currentColor"/><circle cx="8" cy="6.5" r="2" fill="#111d26"/></symbol>
           <symbol id="f-kesehatan" viewBox="-10 -10 20 20"><circle r="9" fill="#f4f0e6" stroke="#8a2c25" stroke-width="1.6"/><path d="M-2 -6h4v4h4v4h-4v4h-4v-4h-4v-4h4z" fill="#c43a30"/></symbol>
           <symbol id="f-kampus" viewBox="-10 -10 20 20"><circle r="9" fill="#24394a" stroke="#d6b061" stroke-width="1.6"/><path d="M-6.5 -1 0 -4.5 6.5 -1 0 2.5z" fill="#f1e7cf"/><path d="M-3.5 1v3c1.5 1.4 5.5 1.4 7 0V1" fill="none" stroke="#f1e7cf" stroke-width="1.2"/></symbol>
@@ -382,12 +396,15 @@ const nFlags = (i) => C.tanda[i] ? C.tanda[i].split('; ').length : 0;
 
 /* ---------- lensa ---------- */
 const pct = (a, b) => (b ? 100 * a / b : null);
+const KAT = { aman: '#3f8a6b', waspada: '#d1a23a', rawan: '#c8392e' };
+const jarakKat = (v, a, b) => v === null || v === undefined ? null : v <= a ? 0 : v <= b ? 1 : 2;
+const hzKat = (v) => v === null || v === undefined ? null : v < 0.333 ? 0 : v < 0.667 ? 1 : 2;
 const LENSES = [
   { id: 'medan', grup: 'Peta dasar', nama: 'Medan', jenis: 'medan', q: 'diturunkan', g: 'linear-gradient(90deg,#3f6a36,#71913f,#b2ad62,#c9ad78,#b58a62)',
     ket: 'Tutupan lahan ESA WorldCover 2021 + relief DEMNAS. Kebun campur: hutan landai < 400 m di dekat permukiman.' },
   { id: 'food', grup: 'Hasil', nama: 'Food', jenis: 'diskret', get: (i) => C.food[i], stops: R.hijau, q: 'diturunkan', ket: 'Medan, pertanian, pesisir berperikanan (BPS), relief.' },
   { id: 'prod', grup: 'Hasil', nama: 'Production', jenis: 'diskret', get: (i) => C.prod[i], stops: R.karat, q: 'diturunkan', ket: 'Medan, bukit/gunung, kepadatan bangunan rujukan.' },
-  { id: 'gold', grup: 'Hasil', nama: 'Gold', jenis: 'diskret', get: (i) => C.gold[i], stops: R.emas, q: 'proksi', ket: '50% usaha Overture Maps + 50% cahaya malam VIIRS 2025. Bukan omzet.' },
+  { id: 'gold', grup: 'Hasil', nama: 'Gold', jenis: 'diskret', get: (i) => C.gold[i], stops: R.emas, q: 'proksi', ket: '50% usaha Overture Maps + 50% cahaya malam VIIRS 2025; cahaya di petak tanpa usaha tidak dihitung. Bukan omzet atau PDRB.' },
   { id: 'pop', grup: 'Warga', nama: 'Kepadatan', jenis: 'log', get: (i) => C.jiwa_km2[i], stops: R.ungu, max: 15000, unit: 'jiwa/km²', q: 'diturunkan', ket: 'Dukcapil 2025 per kecamatan, disebar menurut jumlah bangunan.' },
   { id: 'lansia', grup: 'Warga', nama: 'Lansia 65+', jenis: 'lin', get: (i) => C.pop[i] > 50 ? pct(C.u65[i], C.pop[i]) : null, stops: R.teal, min: 2, max: 8, unit: '% warga', q: 'diturunkan', ket: 'Porsi umur 65+ (pola umur kecamatan).' },
   { id: 'anak', grup: 'Warga', nama: 'Anak 0–14', jenis: 'lin', get: (i) => C.pop[i] > 50 ? pct(C.u0[i], C.pop[i]) : null, stops: R.teal, min: 20, max: 30, unit: '% warga', q: 'diturunkan', ket: 'Porsi umur 0–14 (pola umur kecamatan).' },
@@ -401,6 +418,15 @@ const LENSES = [
   { id: 'tsunami', grup: 'Bahaya', nama: 'Tsunami', jenis: 'lin', get: (i) => C.hz_tsunami[i], stops: R.bahaya, min: 0, max: 1, unit: 'indeks', q: 'diturunkan', ket: 'Indeks bahaya tsunami InaRISK BNPB, 0–1.' },
   { id: 'longsor', grup: 'Bahaya', nama: 'Tanah longsor', jenis: 'lin', get: (i) => C.hz_tanah_longsor[i], stops: R.bahaya, min: 0, max: 1, unit: 'indeks', q: 'diturunkan', ket: 'Indeks bahaya tanah longsor InaRISK BNPB, 0–1.' },
   { id: 'bandang', grup: 'Bahaya', nama: 'Banjir bandang', jenis: 'lin', get: (i) => C.hz_banjir_bandang[i], stops: R.bahaya, min: 0, max: 1, unit: 'indeks', q: 'diturunkan', ket: 'Indeks bahaya banjir bandang InaRISK BNPB, 0–1.' },
+  { id: 'w_likuefaksi', grup: 'Pertanyaan warga', nama: 'Amankah dari likuefaksi?', jenis: 'kat', get: (i) => hzKat(C.hz_likuefaksi[i]), lab: ['Relatif aman', 'Perlu waspada', 'Rawan'], col: [KAT.aman, KAT.waspada, KAT.rawan], q: 'diturunkan', ket: 'Kelas bahaya likuefaksi InaRISK BNPB (rendah < 0,33; tinggi ≥ 0,67). Bukan peta zona larangan bangun; cek ZRB resmi Pemkot.' },
+  { id: 'w_banjir', grup: 'Pertanyaan warga', nama: 'Amankah dari banjir?', jenis: 'kat', get: (i) => hzKat(Math.max(C.hz_banjir[i] ?? 0, C.hz_banjir_bandang[i] ?? 0)), lab: ['Relatif aman', 'Perlu waspada', 'Rawan'], col: [KAT.aman, KAT.waspada, KAT.rawan], q: 'diturunkan', ket: 'Yang lebih tinggi dari bahaya banjir dan banjir bandang InaRISK BNPB.' },
+  { id: 'w_tsunami', grup: 'Pertanyaan warga', nama: 'Amankah dari tsunami?', jenis: 'kat', get: (i) => hzKat(C.hz_tsunami[i]), lab: ['Relatif aman', 'Perlu waspada', 'Rawan'], col: [KAT.aman, KAT.waspada, KAT.rawan], q: 'diturunkan', ket: 'Kelas bahaya tsunami InaRISK BNPB.' },
+  { id: 'w_bus', grup: 'Pertanyaan warga', nama: 'Dekatkah ke rute bus?', jenis: 'kat', get: (i) => C.pop[i] > 0 ? jarakKat(C.bus_m[i], 500, 1000) : null, lab: ['≤ 500 m (jalan kaki ±6 menit)', '500 m–1 km', '> 1 km'], col: ['#3f7fb8', '#9db6c9', '#6b4a3a'], q: 'diturunkan', ket: 'Median jarak garis lurus dari bangunan di petak ke rute Bus Trans Palu terdekat. Rute bukan halte: jarak ke halte bisa lebih jauh.' },
+  { id: 'w_faskes', grup: 'Pertanyaan warga', nama: 'Dekatkah ke faskes?', jenis: 'kat', get: (i) => C.pop[i] > 0 ? jarakKat(C.faskes_m[i], 1000, 2500) : null, lab: ['≤ 1 km', '1–2,5 km', '> 2,5 km'], col: [KAT.aman, KAT.waspada, KAT.rawan], q: 'diturunkan', ket: 'Median jarak garis lurus ke rumah sakit, puskesmas, atau klinik terdekat (OSM + Overture). Data faskes belum lengkap.' },
+  { id: 'w_sekolah', grup: 'Pertanyaan warga', nama: 'Dekatkah ke sekolah?', jenis: 'kat', get: (i) => C.pop[i] > 0 ? jarakKat(C.sekolah_m[i], 1000, 2500) : null, lab: ['≤ 1 km', '1–2,5 km', '> 2,5 km'], col: [KAT.aman, KAT.waspada, KAT.rawan], q: 'diturunkan', ket: 'Median jarak garis lurus ke SD/SMP/SMA terdekat (OSM + Overture). Tidak membedakan jenjang dan daya tampung.' },
+  { id: 'prio', grup: 'Keputusan', nama: 'Zona prioritas', jenis: 'prio', q: 'diturunkan', ket: 'Jumlah kriteria terpenuhi dari yang dipilih di panel Zona prioritas.' },
+  { id: 'jauhbus', grup: 'Keputusan', nama: 'Warga jauh dari bus', jenis: 'log', get: (i) => C.jauh_bus[i], stops: ['#1b2a33', '#3d5a73', '#7c8fb0', '#c9a7d6', '#f2e0f5'], max: 4000, unit: 'jiwa > 500 m', q: 'diturunkan', ket: 'Penduduk petak × pangsa bangunan yang lebih dari 500 m dari rute Bus Trans Palu.' },
+  { id: 'nonusaha', grup: 'Ekonomi', nama: 'Cahaya tanpa usaha', jenis: 'lin', get: (i) => C.nonusaha[i] > 0 ? C.nonusaha[i] : null, stops: ['#5a4a2a', '#a07a2a', '#e0a83a', '#ffd88a'], min: 0.3, max: 0.9, unit: 'indeks VIIRS', q: 'proksi', ket: 'Petak terang di malam hari (> 5 nW) tanpa satu pun usaha Overture: dugaan tambang (Poboya), galian C (Buluri, Watusampu), huntap, atau lampu jalan. Tidak dihitung ke Gold.' },
   { id: 'yakin', grup: 'Data', nama: 'Keyakinan data', jenis: 'yakin', q: 'diturunkan', g: 'linear-gradient(90deg,#3c6b5e,#c9a645,#c8392e)', ket: 'Jumlah catatan kualitas: sel tepi, perlu cek citra, OSM kurang lengkap, dua sumber Gold tidak sepakat.' },
   { id: 'osm', grup: 'Data', nama: 'Kelengkapan OSM', jenis: 'lin', get: (i) => C.b_rasio[i] === null ? null : C.b_rasio[i] * 100, stops: ['#7a2b25', '#c06a32', '#c9b05a', '#6fa26a', '#3d8a7c'], min: 30, max: 100, unit: '% bangunan', q: 'diturunkan', ket: 'Bangunan OSM dibanding rujukan OSM + deteksi ML (Google, Overture).' }
 ];
@@ -417,7 +443,9 @@ function fillOf(i) {
   }
   if (L.jenis === 'risk') return RISK[C.risk[i]];
   if (L.jenis === 'yakin') return ['#3c6b5e', '#c9a645', '#c8392e'][Math.min(nFlags(i), 2)];
+  if (L.jenis === 'prio') return prioCol(prioRaw(i), PRIO.filter((p) => p.on).length);
   const v = L.get(i);
+  if (L.jenis === 'kat') return v === null || v === undefined ? '#2a3333' : L.col[v];
   if (v === null || v === undefined) return '#2a3333';
   if (L.jenis === 'diskret') return L.stops[Math.min(v, 4)];
   if (L.jenis === 'log') return ramp(L.stops, v <= 0 ? 0 : Math.log1p(v) / Math.log1p(L.max));
@@ -478,6 +506,8 @@ function drawTextures() {
     gYield.appendChild(yy);
   }
 }
+const FAC_KECIL = new Set(['klinik', 'sekolah', 'kantor', 'taman', 'spbu']);
+const FAC_NAMA = { kesehatan: 'Rumah sakit', klinik: 'Klinik/puskesmas', kampus: 'Kampus', pasar: 'Pasar', terminal: 'Terminal', bandara: 'Bandara', sekolah: 'Sekolah', kantor: 'Kantor kelurahan/kecamatan', taman: 'Taman/RTH', spbu: 'SPBU' };
 function drawLines() {
   for (const r of DATA.sungai) gRiver.appendChild(el('path', { class: 'river', d: 'M' + r.p.map((q) => px(q).map((v) => v.toFixed(1)).join(',')).join('L'), 'stroke-width': 2 }));
   const W = { 1: [5, 3, '#f0dcae'], 2: [3.6, 2.1, '#e6d2a6'], 3: [2.4, 1.3, '#d9c7a0'] };
@@ -495,7 +525,7 @@ function drawLines() {
     const P = acc[k]; const mx = P.reduce((s, p) => s + p[0], 0) / P.length, my = P.reduce((s, p) => s + p[1], 0) / P.length;
     const t = el('text', { class: 'kecl', x: mx, y: my, 'text-anchor': 'middle', 'data-n': P.length }); t.textContent = title(k); gBound.appendChild(t);
   }
-  for (const f of DATA.fasilitas) { const [x, y] = px(f.p); const g = el('g', { transform: `translate(${x},${y})` }); g.dataset.x = x; g.dataset.y = y; g.appendChild(U('f-' + f.k, 0, 0, 15, 15)); const t = el('title'); t.textContent = f.n; g.appendChild(t); gFac.appendChild(g); }
+  for (const f of DATA.fasilitas) { const [x, y] = px(f.p); const kecil = FAC_KECIL.has(f.k); const g = el('g', { transform: `translate(${x},${y})`, class: kecil ? 'fk' : '' }); g.dataset.x = x; g.dataset.y = y; g.appendChild(U('f-' + f.k, 0, 0, 15, 15)); const t = el('title'); t.textContent = f.n; g.appendChild(t); gFac.appendChild(g); }
 }
 const TP = DATA.transit;
 const KOR = TP ? [...new Set(TP.rute.map((r) => r.k))] : [];
@@ -524,6 +554,38 @@ function pilihBus(k) {
   for (const g of gBus.querySelectorAll('.r.on')) gBus.insertBefore(g, gBus.querySelector('.tp'));
 }
 function setBus(on) { showBus = on; wrap.classList.toggle('showbus', on); if (!on) { pilihBus(null); if (panel.dataset.jenis === 'bus') tutupPanel(); } drawLensbar(); writeHash(); }
+/* ---------- zona prioritas ---------- */
+const P75 = (() => { const v = []; for (let i = 0; i < N; i++) if (C.pop[i] > 50) v.push(C.jiwa_km2[i]); v.sort((a, b) => a - b); return Math.round(v[Math.floor(v.length * .75)] / 100) * 100; })();
+const PRIO = [
+  { id: 'padat', nama: 'Padat penduduk', ket: `≥ ${nf(P75)} jiwa/km² (seperempat petak terpadat)`, f: (i) => C.jiwa_km2[i] >= P75, on: true },
+  { id: 'risk', nama: 'Risiko Tinggi', ket: 'level Tinggi di lensa Risiko (bahaya terberat InaRISK)', f: (i) => C.risk[i] === 3, on: true },
+  { id: 'bus', nama: 'Jauh dari bus', ket: 'lebih dari separuh bangunan > 500 m dari rute Trans Palu', f: (i) => C.bus_pct[i] < 50, on: true },
+  { id: 'faskes', nama: 'Minim faskes', ket: 'median jarak ke RS/puskesmas/klinik > 1,5 km', f: (i) => C.faskes_m[i] > 1500, on: true },
+  { id: 'sekolah', nama: 'Jauh dari sekolah', ket: 'median jarak ke sekolah > 1,5 km', f: (i) => C.sekolah_m[i] > 1500, on: false },
+  { id: 'lansia', nama: 'Banyak lansia', ket: '≥ 6% warga berumur 65+ (pola kecamatan)', f: (i) => C.pop[i] > 0 && C.u65[i] / C.pop[i] >= .06, on: false }
+];
+const PRIO_COL = ['#26343a', '#4d5b52', '#9a7d3a', '#d0642f', '#ef3b2c'];
+function prioRaw(i) { if (!(C.pop[i] > 50)) return null; let n = 0; for (const p of PRIO) if (p.on && p.f(i)) n++; return n; }
+const prioCol = (n, m) => n === null ? '#2a3333' : m && n === m ? PRIO_COL[4] : PRIO_COL[Math.min(3, Math.round(3 * n / Math.max(1, m)))];
+function prioN(i) { return prioRaw(i); }
+function bukaPrio() {
+  if (lens !== 'prio') { lens = 'prio'; recolor(); }
+  const act = PRIO.filter((p) => p.on), m = act.length;
+  const hit = []; for (let i = 0; i < N; i++) if (m && C.pop[i] > 50 && act.every((p) => p.f(i))) hit.push(i);
+  const popHit = hit.reduce((s, i) => s + (C.pop[i] || 0), 0);
+  const byKel = {}; for (const i of hit) { const k = C.kel_slug[i]; (byKel[k] ||= { n: 0, pop: 0, nama: C.kel[i] }); byKel[k].n++; byKel[k].pop += C.pop[i] || 0; }
+  const top = Object.entries(byKel).sort((a, b) => b[1].pop - a[1].pop).slice(0, 10);
+  bukaPanel(`<div class="ph"><button class="x" type="button" id="px" aria-label="Tutup">×</button>
+    <div class="eyebrow">Alat bantu keputusan</div><div class="hd"><div><h2>Zona prioritas</h2><div class="sub">Pilih kriteria; petak yang memenuhi semuanya diberi warna paling terang.</div></div></div></div>
+    <div class="sec"><div class="crit">${PRIO.map((p) => `<label><input type="checkbox" data-p="${p.id}" ${p.on ? 'checked' : ''}><span><b>${p.nama}</b><small>${p.ket}</small></span></label>`).join('')}</div></div>
+    <div class="cards"><div class="card"><div class="k">Petak memenuhi semua</div><div class="v">${hit.length}</div><div class="s">dari ${N} petak</div></div><div class="card"><div class="k">Warga di petak itu</div><div class="v">${kompak(popHit)}</div><div class="s">${nf(100 * popHit / KOTA_POP, 1)}% warga kota</div></div></div>
+    <div class="sec"><h3>Kelurahan teratas <small>menurut warga di petak prioritas</small></h3>${top.length ? `<div class="kv">${top.map(([sl, v]) => `<span class="l"><a href="#kel-${sl}" data-kel="${sl}">${esc(title(v.nama))}</a></span><span class="n">${v.n} petak · ${kompak(v.pop)}</span><span></span>`).join('')}</div>` : '<p class="note" style="margin:0">Tidak ada petak yang memenuhi semua kriteria. Kurangi kriteria.</p>'}
+    <p class="note">Ini alat penyaring, bukan peringkat resmi. Setiap kriteria punya keterbatasan sendiri (lihat Almanak). Gunakan untuk memilih tempat yang perlu dicek di lapangan, bukan untuk memutuskan anggaran sendirian.</p></div>`, 'prio');
+  for (const c of panel.querySelectorAll('.crit input')) c.onchange = () => { PRIO.find((p) => p.id === c.dataset.p).on = c.checked; recolor(); bukaPrio(); };
+  for (const a of panel.querySelectorAll('[data-kel]')) a.onclick = (e) => { e.preventDefault(); bukaKel(a.dataset.kel, true); };
+  $('#px').onclick = tutupPanel; writeHash();
+}
+const KOTA_POP = C.pop.reduce((s, v) => s + (v || 0), 0);
 function recolor() {
   for (let i = 0; i < N; i++) hexEls[i].style.fill = fillOf(i);
   $('#mapwrap').classList.toggle('lensmode', lens !== 'medan');
@@ -560,6 +622,7 @@ function apply(updHash = true) {
   const sc = (g, k) => g.setAttribute('transform', `translate(${g.dataset.x},${g.dataset.y}) scale(${k.toFixed(3)})`);
   if (z >= 2.6) { const k = Math.min(1, 7 / (5.8 * ppu)); for (const g of gYield.children) sc(g, k); }
   gFac.style.display = z >= 1.25 ? '' : 'none';
+  for (const g of gFac.querySelectorAll('.fk')) g.style.display = z >= 2.3 ? '' : 'none';
   { const k = 19 / (15 * ppu); for (const g of gFac.children) sc(g, k); }
   { const k = 1.2 / ppu; for (const g of gHlab.children) sc(g, k); }
   { const k = 1 / ppu; for (const g of gBus.querySelectorAll('.tp')) sc(g, k); }
@@ -626,7 +689,7 @@ function placeBanners() {
   const maxN = z < 1.1 ? 14 : z < 1.7 ? 26 : 99;
   let n = 0;
   for (const j of kelOrder) {
-    const k = KEL[j], b = bnEls[j]; const [x, y] = px(C.ctr[k.sel]);
+    const k = KEL[j], b = bnEls[j]; const [x, y] = px(k.lbl);
     const sx = (x - vb.x) / vb.w * W, sy = (y - vb.y) / vb.h * H - 8;
     const w = b.offsetWidth || 120, h = 21; const box = [sx - w / 2, sy - h / 2, sx + w / 2, sy + h / 2];
     const off = sx < -w || sx > W + w || sy < -h || sy > H + h;
@@ -664,7 +727,7 @@ mini.addEventListener('click', (e) => {
     ['i-pop', '#e8e1cf', kompak(pop), 'Penduduk Dukcapil 2025'], ['i-food', '#86c255', nf(sum(C.food)), 'Total Food semua petak'],
     ['i-prod', '#d07a3a', nf(sum(C.prod)), 'Total Production semua petak'], ['i-gold', '#e3bd55', nf(sum(C.gold)), 'Total Gold semua petak (proksi)'],
     ['i-shop', '#d9c38f', nf(sum(C.usaha)), 'Tempat usaha di Overture Maps'], ['i-risk', '#d64a3b', nf(100 * terp / pop) + '%', 'Warga di petak berisiko Tinggi'],
-    ['i-map', '#9fc4cf', '45 kel', 'Kelurahan dengan petak di peta']
+    ['i-map', '#9fc4cf', KEL.length + ' kel', 'Kelurahan resmi (batas Kemendagri via InaRISK)'], ['i-bus', '#8fc1e3', nf(100 - 100 * sum(C.jauh_bus) / pop) + '%', 'Warga ≤ 500 m dari rute Bus Trans Palu (diturunkan)']
   ];
   $('#stats').innerHTML = items.map(([i, c, v, t]) => `<span class="st" title="${t}">${ico(i, '', `color:${c}`)}<span class="num" style="color:${c}">${v}</span></span>`).join('');
 }
@@ -672,14 +735,16 @@ mini.addEventListener('click', (e) => {
 /* ---------- bilah & pemilih lensa ---------- */
 function drawLensbar() {
   const lb = $('#lensbar');
-  const extra = QUICK.includes(lens) ? '' : `<button class="lb" type="button" aria-pressed="true" data-l="${lens}">${LENS[lens].nama}</button>`;
+  const extra = QUICK.includes(lens) || lens === 'prio' ? '' : `<button class="lb" type="button" aria-pressed="true" data-l="${lens}">${LENS[lens].nama}</button>`;
   lb.innerHTML = `<button class="lb" type="button" id="facBtn" aria-pressed="${showFac}">${ico('i-pin')}Fasilitas</button>` +
     (TP ? `<button class="lb" type="button" id="busBtn" aria-pressed="${showBus}">${ico('i-bus')}Bus</button>` : '') +
     QUICK.map((id) => `<button class="lb" type="button" data-l="${id}" aria-pressed="${lens === id}">${LENS[id].nama}</button>`).join('') + extra +
+    `<button class="lb" type="button" id="prioBtn" aria-pressed="${lens === 'prio'}">${ico('i-target')}Prioritas</button>` +
     `<button class="lb more" type="button" id="moreBtn" aria-expanded="false">${ico('i-layers')}Lensa ▾</button>`;
   for (const b of lb.querySelectorAll('[data-l]')) b.onclick = () => setLens(b.dataset.l);
   $('#facBtn').onclick = () => { showFac = !showFac; wrap.classList.toggle('hidefac', !showFac); drawLensbar(); };
   $('#moreBtn').onclick = pemilihLensa;
+  $('#prioBtn').onclick = () => { if (lens === 'prio' && panel.dataset.jenis === 'prio') { tutupPanel(); setLens('medan'); } else bukaPrio(); };
   if (TP) $('#busBtn').onclick = () => { if (!showBus) { setBus(true); bukaBus(null); } else setBus(false); };
 }
 function setLens(id) { lens = id; recolor(); writeHash(); }
@@ -695,6 +760,15 @@ function drawLegend() {
   if (lens === 'medan') {
     const ada = Object.keys(MEDAN).filter((m) => C.medan.includes(m));
     lg.innerHTML = `<h4>Medan ${Q(L.q)}</h4><div class="row">${ada.map((m) => `<span class="it"><span class="sw" style="background:${MEDAN[m]}"></span>${m} <span style="color:var(--muted)">${C.medan.filter((x) => x === m).length}</span></span>`).join('')}</div><p>${L.ket}</p>`;
+  } else if (L.jenis === 'kat') {
+    const cnt = L.lab.map(() => 0), pp = L.lab.map(() => 0); for (let i = 0; i < N; i++) { const v = L.get(i); if (v !== null && v !== undefined) { cnt[v]++; pp[v] += C.pop[i] || 0; } }
+    const tot = pp.reduce((a, b) => a + b, 0) || 1;
+    lg.innerHTML = `<h4>${L.nama} ${Q(L.q)}</h4><div class="row" style="flex-direction:column;gap:3px">${L.lab.map((t, k) => `<span class="it"><span class="sw" style="background:${L.col[k]}"></span>${t} <span style="color:var(--muted)">${nf(100 * pp[k] / tot)}% warga</span></span>`).join('')}</div><p>${L.ket}</p>`;
+  } else if (L.jenis === 'prio') {
+    const act = PRIO.filter((p) => p.on), m = act.length; const cnt = Array(m + 1).fill(0), pp = Array(m + 1).fill(0);
+    for (let i = 0; i < N; i++) { const n = prioRaw(i); if (n !== null) { cnt[n]++; pp[n] += C.pop[i] || 0; } }
+    lg.innerHTML = `<h4>Zona prioritas ${Q('diturunkan')}</h4><div class="row" style="flex-direction:column;gap:3px">${[...Array(act.length + 1).keys()].reverse().map((n) => `<span class="it"><span class="sw" style="background:${prioCol(n, m)}"></span>${n === act.length ? 'Semua kriteria' : n + ' kriteria'} <span style="color:var(--muted)">${cnt[n]} petak · ${kompak(pp[n])} warga</span></span>`).join('')}</div><p>${act.map((p) => p.nama).join(' + ') || 'Belum ada kriteria dipilih'}. <a href="#" id="prioOpen">Ubah kriteria</a></p>`;
+    lg.hidden = false; const po = $('#prioOpen'); if (po) po.onclick = (e) => { e.preventDefault(); bukaPrio(); }; return;
   } else if (L.jenis === 'risk' || L.jenis === 'yakin' || L.jenis === 'diskret') {
     const lab = L.jenis === 'risk' ? RISK_LBL : L.jenis === 'yakin' ? ['Tanpa catatan', '1 catatan', '2+ catatan'] : ['0', '1', '2', '3', '4+'];
     const col = L.jenis === 'risk' ? RISK : L.jenis === 'yakin' ? ['#3c6b5e', '#c9a645', '#c8392e'] : L.stops;
@@ -739,11 +813,13 @@ function fokusKotak(b) {
   return b;
 }
 
+const kelPath = (k) => k.geo.map((r) => 'M' + r.map((q) => px(q).map((v) => v.toFixed(1)).join(',')).join('L') + 'Z').join('');
+function kelBox(k, pad = 80) { let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; for (const r of k.geo) for (const q of r) { const [x, y] = px(q); x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); } return { x: x0 - pad, y: y0 - pad, w: x1 - x0 + 2 * pad, h: y1 - y0 + 2 * pad }; }
 function bukaKel(slug, fly) {
   const k = KEL.find((x) => x.slug === slug); if (!k) return;
   selKel = slug; selHex = -1; for (const h of hexEls) h.classList.remove('sel');
-  const idx = []; for (let i = 0; i < N; i++) if (C.kel_slug[i] === slug) idx.push(i);
-  gSel.innerHTML = ''; gSel.appendChild(el('path', { class: 'glow', d: outline(idx) }));
+  const idx = k.cells, wOf = (i) => k.w[idx.indexOf(i)] ?? 0;
+  gSel.innerHTML = ''; gSel.appendChild(el('path', { class: 'glow', d: kelPath(k) }));
   // label petak: penduduk & level risiko
   gHlab.textContent = '';
   for (const i of idx) { const [x0, y0] = px(C.ctr[i]); if (!C.pop[i]) continue;
@@ -752,10 +828,10 @@ function bukaKel(slug, fly) {
     g.appendChild(el('circle', { cx: x - w / 2 + 7, cy: y - 23.5, r: 3, fill: RISK[C.risk[i]] }));
     const tx = el('text', { x: x + 4, y: y - 20.5, 'text-anchor': 'middle', 'font-size': 8.5, 'font-family': 'IBM Plex Mono, monospace', fill: '#ece5d3' }); tx.textContent = t; g.appendChild(tx); gHlab.appendChild(g); }
   apply(false);
-  if (fly) flyTo(fokusKotak(bbox(idx)));
+  if (fly) flyTo(fokusKotak(kelBox(k)));
   const s = SPES[k.spes], B = DATA.bps[k.kec] || {};
   const medanCnt = {}; for (const i of idx) medanCnt[C.medan[i]] = (medanCnt[C.medan[i]] || 0) + 1;
-  const riskPop = [0, 0, 0, 0]; for (const i of idx) riskPop[C.risk[i]] += C.pop[i] || 0;
+  const riskPop = [0, 0, 0, 0]; for (const i of idx) riskPop[C.risk[i]] += (C.pop[i] || 0) * wOf(i);
   const u15 = Math.max(0, k.pop - k.u0 - k.u65);
   const fig = (col) => `<svg viewBox="0 0 10 16" aria-hidden="true"><circle cx="5" cy="3" r="2.6" fill="${col}"/><path d="M1 16V9a4 4 0 0 1 8 0v7z" fill="${col}"/></svg>`;
   const nFig = 20, per = k.pop / nFig; const a0 = Math.round(k.u0 / per), a65 = Math.round(k.u65 / per), a15 = Math.max(0, nFig - a0 - a65);
@@ -779,14 +855,14 @@ function bukaKel(slug, fly) {
       <div class="stack">${riskPop.map((v, j) => `<i style="width:${k.pop ? 100 * v / k.pop : 0}%;background:${RISK[j]}"></i>`).join('')}</div>
       <div class="keys">${riskPop.map((v, j) => `<span><b style="background:${RISK[j]}"></b>${RISK_LBL[j]}: ${kompak(v)}</span>`).join('')}</div>
       <p class="note">Warga menurut level risiko petak tempat tinggalnya. ${nf(k.tinggi_pct)}% warga kelurahan ini tinggal di petak berlevel Tinggi.</p>
-      <div class="kv" style="margin-top:10px">${row('Hunian tetap pascabencana (kecamatan)', nf(B.huntap_n), 'terukur')}${row('Rumah tidak layak huni (kecamatan)', nf(B.rtlh_n), 'terukur')}</div></div>`
+      <div class="kv" style="margin-top:10px">${row('Warga ≤ 500 m dari rute bus', nf(k.bus_pct) + '%', 'diturunkan')}${row('Hunian tetap pascabencana (kecamatan)', nf(B.huntap_n), 'terukur')}${row('Rumah tidak layak huni (kecamatan)', nf(B.rtlh_n), 'terukur')}</div></div>`
   };
   bukaPanel(`<div class="ph"><button class="x" type="button" id="px" aria-label="Tutup">×</button>
       <div class="eyebrow">Profil kelurahan · Kec. ${esc(title(k.kec))}</div>
-      <div class="hd">${hexBadge(kompak(k.pop), s.warna)}<div><h2>${esc(title(k.kel))}</h2><div class="sub">${k.n} petak · ${nf(k.luas, 1)} km² di dalam kota</div>
+      <div class="hd">${hexBadge(kompak(k.pop), s.warna)}<div><h2>${esc(title(k.kel))}</h2><div class="sub">setara ${nf(k.n, 1)} petak · ${nf(k.luas, 1)} km² di dalam kota</div>
       <span class="chip" style="background:${s.warna}">${ico(s.ico)}${s.nama}</span></div></div></div>
     <div class="cards"><div class="card"><div class="k">Penduduk 2025</div><div class="v num" style="font-family:var(--f-display)">${nf(k.pop)}</div><div class="s">${nf(100 * k.pop / 404381, 1)}% warga kota</div></div>
-      <div class="card"><div class="k">Tempat usaha</div><div class="v" style="color:var(--gold)">${nf(k.usaha)}</div><div class="s">Gold ${nf(k.gold)} dari ${k.n} petak</div></div></div>
+      <div class="card"><div class="k">Tempat usaha</div><div class="v" style="color:var(--gold)">${nf(k.usaha)}</div><div class="s">Gold ${nf(k.gold)} dari setara ${nf(k.n, 1)} petak</div></div></div>
     <div class="medals">${medal(k.rank_pop, 'Penduduk')}${medal(k.rank_gold, 'Gold')}${medal(k.rank_food, 'Food')}${medal(k.rank_prod, 'Production')}</div>
     <p class="note" style="padding:0 18px">Peringkat di antara ${KEL.length} kelurahan; penduduk dihitung total, hasil dihitung per petak. ${s.nama}: hasil per petak kelurahan ini paling menonjol di ${({ food: 'Food', prod: 'Production', gold: 'Gold', alam: 'alam (warga < 500)' })[k.spes]}.</p>
     <div class="tabs" role="tablist">${['warga', 'ekonomi', 'lahan', 'bahaya'].map((t, j) => `<button class="tab" role="tab" type="button" data-t="${t}" aria-selected="${j === 0}">${t}</button>`).join('')}</div>
@@ -799,6 +875,10 @@ function bukaKel(slug, fly) {
 }
 
 function bboxRute(k) { let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; for (const r of TP.rute) if (r.k === k) for (const q of r.p) { const [x, y] = px(q); x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); } return { x: x0 - 120, y: y0 - 120, w: x1 - x0 + 240, h: y1 - y0 + 420 }; }
+function jangkauKec() {
+  const a = {}; for (let i = 0; i < N; i++) { const k = C.kec[i]; (a[k] ||= { kec: k, pop: 0, jauh: 0 }); a[k].pop += C.pop[i] || 0; a[k].jauh += C.jauh_bus[i] || 0; }
+  return Object.values(a).map((r) => ({ ...r, pct: 100 - 100 * r.jauh / Math.max(1, r.pop), huntap: (DATA.bps[r.kec] || {}).huntap_n })).sort((x, y) => x.pct - y.pct);
+}
 function bukaBus(k, fly = true) {
   if (!TP) return;
   if (!showBus) { showBus = true; wrap.classList.add('showbus'); }
@@ -809,7 +889,9 @@ function bukaBus(k, fly = true) {
     const km = (kk) => TP.rute.filter((r) => r.k === kk).map((r) => r.km);
     isi = `<div class="sec"><h3>Koridor <small>panjang pergi / pulang</small></h3><div class="kv">${KOR.map((kk) => { const r = TP.rute.find((x) => x.k === kk); const [a, b] = km(kk);
       return `<span class="l"><b style="color:${r.w}">■</b> ${kk} · ${esc(r.r.replace(/ \(via.*\)/, ''))}</span><span class="n">${nf(a, 1)} / ${nf(b, 1)} km</span><span></span>`; }).join('')}</div>
-      <p class="note">Garis penuh = arah pergi, garis putus = arah pulang. Klik garis atau nomor koridor untuk melihat urutannya.</p></div>`;
+      <p class="note">Garis penuh = arah pergi, garis putus = arah pulang. Klik garis atau nomor koridor untuk melihat urutannya.</p></div>
+      <div class="sec"><h3>Jangkauan per kecamatan <small>warga ≤ 500 m dari rute · huntap (BPS)</small></h3><div class="kv">${jangkauKec().map((r) => `<span class="l">${esc(title(r.kec))}</span><span class="n">${nf(r.pct)}% · ${kompak(r.jauh)} jauh</span><span class="n" title="Hunian tetap pascabencana, BPS">${r.huntap ? nf(r.huntap) + ' huntap' : ''}</span>`).join('')}</div>
+      <p class="note">Secara kota, ${nf(100 - 100 * C.jauh_bus.reduce((a, b) => a + (b || 0), 0) / KOTA_POP)}% warga tinggal ≤ 500 m dari salah satu rute. Lokasi huntap belum tersedia sebagai titik; angka huntap di atas adalah jumlah per kecamatan dari BPS, jadi belum bisa dipastikan huntap mana yang terlayani. Lensa <a href="#" id="toJauh">Warga jauh dari bus</a> menunjukkan kantong permukiman di luar jangkauan.</p></div>`;
   } else {
     const rr = TP.rute.filter((r) => r.k === k);
     isi = rr.map((r) => `<div class="sec"><h3>${r.a === 'pergi' ? 'Pergi' : 'Pulang'} <small>${esc(r.r)} · ≈${nf(r.km, 1)} km ${Q('diturunkan')}</small></h3>${daftar(r.u)}</div>`).join('');
@@ -823,12 +905,24 @@ function bukaBus(k, fly = true) {
     <p class="note">Sumber: ${esc(TP.sumber)}. © kontributor OpenStreetMap (ODbL).</p></div>`, 'bus');
   pilihBus(k);
   for (const b of panel.querySelectorAll('.kor button')) b.onclick = () => bukaBus(b.dataset.k || null);
+  const tj = $('#toJauh'); if (tj) tj.onclick = (e) => { e.preventDefault(); setLens('jauhbus'); };
   $('#px').onclick = tutupPanel;
-  if (fly) flyTo(fokusKotak(k ? bboxRute(k) : { x: city.x, y: city.y, w: city.w, h: city.h - 380 }));
+  if (fly) flyTo(k ? fokusKotak(bboxRute(k)) : fokusKotak({ ...city }));
   drawLensbar(); writeHash();
 }
 
 const NAMA_HZ = { likuefaksi: 'Likuefaksi', tanah_longsor: 'Tanah longsor', tsunami: 'Tsunami', banjir_bandang: 'Banjir bandang', banjir: 'Banjir', gelombang_ekstrim_dan_abrasi: 'Gelombang & abrasi', cuaca_ekstrim: 'Cuaca ekstrem' };
+function tanyaWarga(i) {
+  const m = (v) => v === null || v === undefined ? '–' : v < 1000 ? `${nf(Math.round(v / 50) * 50)} m` : `${nf(v / 1000, 1)} km`;
+  const qs = [['w_likuefaksi', 'Amankah dari likuefaksi?'], ['w_banjir', 'Amankah dari banjir?'], ['w_tsunami', 'Amankah dari tsunami?']].map(([id, t]) => {
+    const L = LENS[id], v = L.get(i); return v === null ? '' : `<span class="d" style="background:${L.col[v]}"></span><span>${t} <b>${L.lab[v]}</b></span>`; }).join('');
+  const jar = C.pop[i] > 0 ? `<span class="d" style="background:${LENS.w_bus.col[LENS.w_bus.get(i)]}"></span><span>Rute bus terdekat: <b>${m(C.bus_m[i])}</b> <small>(${nf(C.bus_pct[i])}% bangunan dalam 500 m; rute, bukan halte)</small></span>
+    <span class="d" style="background:${LENS.w_faskes.col[LENS.w_faskes.get(i)]}"></span><span>Faskes terdekat: <b>${m(C.faskes_m[i])}</b></span>
+    <span class="d" style="background:${LENS.w_sekolah.col[LENS.w_sekolah.get(i)]}"></span><span>Sekolah terdekat: <b>${m(C.sekolah_m[i])}</b></span>
+    <span class="d" style="background:#6b6f73"></span><span>Kantor kelurahan/kecamatan: <b>${m(C.kantor_m[i])}</b> · taman: <b>${m(C.taman_m[i])}</b></span>` : '';
+  return `<div class="sec"><h3>Pertanyaan warga ${Q('diturunkan')}</h3><div class="tanya">${qs}${jar}</div>
+    <p class="note">Jarak garis lurus (median dari bangunan di petak), bukan jarak tempuh. Kelas bahaya dari InaRISK BNPB untuk seluruh petak ±0,74 km², bukan untuk satu rumah; untuk izin bangun, rujuk peta Zona Rawan Bencana resmi.</p></div>`;
+}
 function bukaPetak(i, fly) {
   if (selKel !== C.kel_slug[i]) { selKel = null; gSel.textContent = ''; gHlab.textContent = ''; }
   for (const h of hexEls) h.classList.remove('sel'); selHex = i; hexEls[i].classList.add('sel'); hexEls[i].parentNode.appendChild(hexEls[i]);
@@ -858,6 +952,7 @@ function bukaPetak(i, fly) {
       <p class="note">* Cuaca ekstrem ditampilkan tetapi tidak ikut menentukan level Risiko. Level Tinggi bila rerata ≥ 0,67 atau ≥ 25% petak berkelas tinggi.</p></div>
     <div class="sec"><h3>Konteks kecamatan <small>BPS 2026, seluruh kecamatan</small></h3><div class="kv">
       ${row('Penduduk kecamatan', nf(B.penduduk_jiwa), 'terukur')}${row('Industri kecil & menengah', nf(B.ikm_n), 'terukur')}${row('Hunian tetap pascabencana', nf(B.huntap_n), 'terukur')}</div></div>
+    ${tanyaWarga(i)}
     <div class="sec"><h3>Catatan kualitas</h3>${flags.length ? `<ul class="flags">${flags.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : '<p class="note" style="margin:0">Tidak ada catatan khusus.</p>'}</div>
     <div class="srcs">${SRC}</div>`);
   $('#px').onclick = tutupPanel; $('#toKel').onclick = () => bukaKel(kslug, true);
@@ -887,10 +982,21 @@ const ALMANAK = () => { const A = DATA.aturan; return `<div class="prose">
   <tr><td>Medan</td><td>Kelas berurutan dari persen tutupan WorldCover (terbangun ≥ 40% Kota; pohon ≥ ${A.hutan_ambang.utama}% Hutan; …). Hutan berelief ${A.kebun_campur.relief.join('/')} di bawah ${A.kebun_campur.elev_maks_m} m dengan ≥ ${A.kebun_campur.bangunan_min_per_km2} bangunan/km² menjadi Kebun campur.</td><td>${Q('diturunkan')}</td></tr>
   <tr><td>Food</td><td>Dasar medan (Sabana 2, Kebun campur 2, Hutan/Kota 1, Tanah gersang 0) + 1 bila pertanian ≥ 10% + 1 pesisir berperikanan (BPS) − 1 gunung.</td><td>${Q('diturunkan')}</td></tr>
   <tr><td>Production</td><td>Dasar medan (Kota, Pinggiran, Hutan, Kebun campur 1) + 1 bukit/gunung + 1/2/3 untuk ≥ 300/1.000/2.000 bangunan per km².</td><td>${Q('diturunkan')}</td></tr>
-  <tr><td>Gold</td><td>round(4 × (0,5 × indeks usaha Overture + 0,5 × indeks cahaya malam VIIRS)).</td><td>${Q('proksi')}</td></tr>
+  <tr><td>Gold</td><td>round(4 × (0,5 × indeks usaha Overture + 0,5 × indeks cahaya malam VIIRS)). Di petak terang tanpa satu pun usaha Overture (> ${A.gold.cahaya_tanpa_usaha.viirs_rad_min} nW), cahaya tidak dihitung; lihat lensa Cahaya tanpa usaha.</td><td>${Q('proksi')}</td></tr>
+  <tr><td>Dekat bus</td><td>Bangunan ≤ 500 m (garis lurus) dari rute Bus Trans Palu hasil runutan poster. Warga terjangkau = penduduk petak × pangsa bangunan itu.</td><td>${Q('diturunkan')}</td></tr>
+  <tr><td>Jarak fasilitas</td><td>Median jarak garis lurus dari bangunan di petak ke fasilitas terdekat (OSM 26 Nov 2026 + Overture Maps, duplikat < 60 m dibuang).</td><td>${Q('diturunkan')}</td></tr>
+  <tr><td>Kelurahan</td><td>Angka kelurahan = jumlah nilai petak × pangsa luas petak di dalam batas kelurahan resmi (46 kelurahan).</td><td>${Q('diturunkan')}</td></tr>
   <tr><td>Risiko</td><td>Level tertinggi dari banjir, banjir bandang, gelombang, likuefaksi, longsor, tsunami. Tinggi bila rerata ≥ 0,667 atau ≥ 25% piksel kelas tinggi. Tanpa indeks multi-bahaya dan cuaca ekstrem.</td><td>${Q('diturunkan')}</td></tr>
   </table></div>
   <p>Semua angka aturan adalah pilihan desain gim, bukan klasifikasi resmi. Skrip dan README lengkap ada di folder proyek (<code>scripts/build_skor_game.py</code>, <code>data/processed/skor_game/README.md</code>).</p>
+  <h3>Keterbatasan yang perlu diingat</h3><ul>
+  <li><b>Tahun data tidak seragam.</b> Elevasi DEMNAS direkam sebelum gempa 2018, tutupan lahan WorldCover 2021, penduduk dan cahaya malam 2025, rute bus 2026. Gempa, likuefaksi, dan relokasi 2018 mengubah permukiman; peta ini menumpuk keadaan dari tahun yang berbeda.</li>
+  <li><b>Umur dan penduduk dari angka kecamatan.</b> Dukcapil hanya membuka angka per kecamatan. Penduduk disebar ke petak menurut jumlah bangunan, dan pola umur setiap kelurahan dalam satu kecamatan dibuat sama. Jangan menyimpulkan perbedaan umur antarkelurahan dari peta ini (kekeliruan ekologis).</li>
+  <li><b>Gold condong ke ekonomi digital.</b> Overture memuat usaha yang tampil di peta dan media sosial. Pasar tradisional, pedagang kaki lima, petani, dan nelayan kurang terekam. Gold bukan PDRB, omzet, atau ukuran kesejahteraan.</li>
+  <li><b>Bus: rute, bukan halte.</b> Poster resmi tidak memuat koordinat halte, jadwal, atau tarif. Jarak ke bus diukur ke garis rute, sehingga akses sebenarnya bisa lebih buruk.</li>
+  <li><b>Fasilitas belum lengkap.</b> Sekolah, faskes, dan kantor diambil dari OSM dan Overture; tidak semua tercatat dan daya tampungnya tidak diketahui.</li>
+  <li><b>Skor gim bukan indikator kinerja.</b> Food, Production, Gold, dan Zona prioritas adalah alat baca, bukan pengganti IPM, angka kemiskinan, atau indikator RPJMD.</li>
+  <li><b>Lokasi huntap belum ada sebagai data terbuka.</b> BPS mencatat jumlah huntap per kecamatan; titiknya belum bisa dipetakan.</li></ul>
   <h3>Catatan penting</h3><ul>
   <li>Palu duduk di atas tanah aluvial yang rawan likuefaksi menurut InaRISK, jadi 71% warga tinggal di petak berlevel Tinggi. Skala Risiko sengaja belum diubah.</li>
   <li>Kebun campur adalah hipotesis dari data, belum dicek ke citra resolusi tinggi.</li>
@@ -930,9 +1036,9 @@ function readHash() {
   const lm = h.match(/-l-([a-z]+)$/); if (lm && LENS[lm[1]]) { lens = lm[1]; h = h.slice(0, lm.index); recolor(); }
   if (h.endsWith('-b') && TP) { h = h.slice(0, -2); showBus = true; wrap.classList.add('showbus'); drawLensbar(); }
   let m;
-  if (TP && (m = h.match(/^bus-([a-z0-9]+)$/))) { const k = KOR.find((x) => x.toLowerCase() === m[1]) || null; bukaBus(k, false); setView(fokusKotak(k ? bboxRute(k) : { x: city.x, y: city.y, w: city.w, h: city.h - 380 }), false); return true; }
+  if (TP && (m = h.match(/^bus-([a-z0-9]+)$/))) { const k = KOR.find((x) => x.toLowerCase() === m[1]) || null; bukaBus(k, false); setView(fokusKotak(k ? bboxRute(k) : { ...city }), false); return true; }
   if ((m = h.match(/^at-(-?\d+)-(-?\d+)-(\d+)$/))) { const z = +m[3] / 100, b = fitBox(city); vb = { w: b.w / z, h: b.h / z, x: +m[1] - b.w / z / 2, y: +m[2] - b.h / z / 2 }; apply(false); return true; }
-  if ((m = h.match(/^kel-([a-z0-9-]+)$/))) { bukaKel(m[1], false); const idx = []; for (let i = 0; i < N; i++) if (C.kel_slug[i] === m[1]) idx.push(i); if (idx.length) setView(fokusKotak(bbox(idx)), false); return true; }
+  if ((m = h.match(/^kel-([a-z0-9-]+)$/))) { const k = KEL.find((x) => x.slug === m[1]); if (k) { bukaKel(m[1], false); setView(fokusKotak(kelBox(k)), false); return true; } }
   if ((m = h.match(/^petak-([0-9a-f]+)$/))) { const i = C.h3.indexOf(m[1]); if (i >= 0) { setView(fokusKotak(bbox([i], 400)), false); bukaPetak(i, false); return true; } }
   return false;
 }

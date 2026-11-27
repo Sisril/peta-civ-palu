@@ -64,7 +64,11 @@
     "bobot_overture": 0.5,
     "bobot_viirs": 0.5,
     "skala": 4,
-    "beda_sumber": 0.4
+    "beda_sumber": 0.4,
+    "cahaya_tanpa_usaha": {
+      "viirs_rad_min": 5.0,
+      "usaha_maks": 0
+    }
   },
   "risiko": {
     "bahaya": [

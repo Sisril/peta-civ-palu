@@ -46,10 +46,10 @@ Rincian setiap file (URL unduhan, tanggal) ada di `data/katalog.csv`. Metode dan
 
 ## Cara membangun ulang
 
-Butuh Python 3.10+ dan paket: `pandas numpy geopandas shapely h3>=4 rasterio h5py pyarrow openpyxl pdfplumber networkx matplotlib`.
+Butuh Python 3.10+ dan paket: `pandas numpy geopandas shapely h3>=4 rasterio h5py pyarrow openpyxl pdfplumber networkx scipy matplotlib`.
 
 ```bash
-pip install pandas numpy geopandas shapely "h3>=4" rasterio h5py pyarrow openpyxl pdfplumber networkx matplotlib
+pip install pandas numpy geopandas shapely "h3>=4" rasterio h5py pyarrow openpyxl pdfplumber networkx scipy matplotlib
 ```
 
 1. Unduh data mentah ke `data/raw/<sumber>/` sesuai `data/katalog.csv` (nama folder: `inarisk`, `osm`, `overture`, `google_open_buildings`, `worldcover`, `demnas`, `viirs`, `bps`, `sdi`, `transpalu`).
@@ -64,6 +64,7 @@ pip install pandas numpy geopandas shapely "h3>=4" rasterio h5py pyarrow openpyx
    python scripts/build_viirs_h3.py           # cahaya malam
    python scripts/ekstrak_bps_dalam_angka.py  # tabel BPS per kecamatan
    python scripts/build_transpalu.py          # rute Trans Palu
+   python scripts/build_akses.py              # jangkauan bus dan jarak ke fasilitas (butuh shapely, scipy)
    python scripts/build_skor_game.py          # aturan skor Food/Production/Gold/Risiko
    python scripts/build_prototipe_web.py      # menghasilkan web/peta_civ_palu.html
    ```

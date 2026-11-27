@@ -73,6 +73,8 @@ Sebaran: 0 = 300, 1 = 180, 2 = 68, 3 = 46, 4 = 9. Lima sel Gold 4 ada di Lolu Ut
 
 `gold_beda_sumber` menandai sel dengan selisih indeks >= 0,4. Ada 105 sel, semuanya "terang VIIRS, sedikit usaha Overture" (tidak ada kebalikannya). Ini mencakup 59 sel yang sudah dicatat di README VIIRS (Tondo, Poboya, Petobo, Buluri/Watusampu: dugaan tambang, huntap, galian C).
 
+**Cahaya tanpa usaha (sejak 27 Nov 2026).** Sel yang terang di VIIRS (> 5 nW/cm²/sr) tetapi tidak punya satu pun usaha Overture (59 sel: terutama Tondo, Poboya, Petobo, Buluri, Watusampu) tidak lagi mendapat Gold dari VIIRS. Cahayanya kemungkinan berasal dari tambang, galian C, huntap, atau lampu jalan, bukan dari perdagangan. Nilainya disimpan di kolom `cahaya_non_usaha` dan tampil sebagai lensa "Cahaya tanpa usaha". Total Gold kota turun dari 490 ke 427.
+
 ## Risiko (label: diturunkan)
 
 **Status 27 Nov 2026: skala ini disimpan apa adanya atas keputusan pengguna; jangan diubah sebelum ada keputusan baru.**

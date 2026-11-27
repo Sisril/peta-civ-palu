@@ -181,6 +181,16 @@ def fasilitas():
         if t.get("aeroway") == "aerodrome":
             cc = e["center"] if isinstance(e["center"], dict) else json.loads(e["center"].replace("'", '"'))
             out.append({"k": "bandara", "n": t.get("name", "Bandara"), "p": [round(float(cc["lon"]), 5), round(float(cc["lat"]), 5)]})
+    lay = json.loads((AKAR / "data/processed/akses/fasilitas_layanan.geojson").read_text())
+    for f in lay["features"]:
+        pr = f["properties"]
+        if pr["jenis"] == "kesehatan" and any(x in (pr["nama"] or "").lower() for x in ["rumah sakit", "rsu", "rs "]) and pr["sumber"] == "OSM":
+            continue   # rumah sakit OSM sudah masuk dari amenity=hospital
+        nm = pr["nama"] or {"kesehatan": "Fasilitas kesehatan", "sekolah": "Sekolah", "kantor": "Kantor kelurahan/kecamatan",
+                            "taman": "Taman", "spbu": "SPBU"}[pr["jenis"]]
+        k = pr["jenis"] if pr["jenis"] != "kesehatan" else "klinik"
+        out.append({"k": k, "n": nm + (f" ({pr['jenjang']})" if pr.get("jenjang") else ""), "p": [round(v, 5) for v in f["geometry"]["coordinates"]],
+                    "s": pr["sumber"]})
     # buang duplikat nama yang berdekatan
     lihat, uniq = set(), []
     for f in out:
@@ -209,20 +219,41 @@ def transit():
             "sumber": "Poster Rute Terbaru Bus Trans Palu 2026 (Pemkot Palu); jalur dicocokkan ke jaringan jalan OSM"}
 
 
+def bobot_kelurahan(h):
+    """Matriks bobot luas sel x kelurahan dari batas resmi (InaRISK/Kemendagri, 46 kelurahan).
+
+    Sebelumnya kelurahan = pemilik irisan terbesar tiap sel, sehingga kelurahan kecil (Siranindi)
+    tidak punya sel sama sekali. Sekarang setiap angka kelurahan = jumlah nilai sel x pangsa luas
+    sel (bagian dalam kota) yang jatuh di kelurahan itu."""
+    from shapely.geometry import Polygon, shape
+    from shapely.ops import unary_union
+    g = json.loads((AKAR / "data/raw/inarisk/batas_kelurahan.geojson").read_text())
+    kel = [(f["properties"]["NAMA_KEL"], f["properties"]["NAMA_KEC"], shape(f["geometry"]).buffer(0)) for f in g["features"]]
+    kota = unary_union([k[2] for k in kel])
+    W = np.zeros((len(h), len(kel)))
+    for i, c in enumerate(h.h3):
+        poly = Polygon([(lng, lat) for lat, lng in h3.cell_to_boundary(c)])
+        dalam = poly.intersection(kota).area
+        if dalam <= 0:
+            continue
+        for j, (_, _, kp) in enumerate(kel):
+            if poly.intersects(kp):
+                W[i, j] = poly.intersection(kp).area / dalam
+    return kel, W
+
+
 def kelurahan(h, o):
-    d = pd.DataFrame({"kel": h.kelurahan, "kec": h.kecamatan, "pop": h.penduduk_2025.fillna(0),
-                      "food": o.food, "prod": o.production, "gold": o.gold, "usaha": h.usaha_n.fillna(0),
-                      "luas": h.luas_kota_km2.fillna(0), "tinggi": (o.risiko == 3) * h.penduduk_2025.fillna(0),
+    kel, W = bobot_kelurahan(h)
+    v = pd.DataFrame({"pop": h.penduduk_2025.fillna(0), "food": o.food, "prod": o.production, "gold": o.gold,
+                      "usaha": h.usaha_n.fillna(0), "luas": h.luas_kota_km2.fillna(0),
+                      "tinggi": (o.risiko == 3) * h.penduduk_2025.fillna(0),
                       "u65": h.penduduk_65plus.fillna(0), "u0": h.penduduk_0_14.fillna(0), "kk": h.keluarga_2025.fillna(0),
                       "b_ref": h.bangunan_ref_n.fillna(0), "kuliner": h.kuliner_n.fillna(0), "belanja": h.belanja_n.fillna(0),
-                      "jasa": h.jasa_n.fillna(0), "inap": h.penginapan_n.fillna(0)})
-    g = d.groupby("kel")
-    a = g.agg(kec=("kec", "first"), pop=("pop", "sum"), n=("pop", "size"), food=("food", "sum"), prod=("prod", "sum"),
-              gold=("gold", "sum"), usaha=("usaha", "sum"), luas=("luas", "sum"), tinggi=("tinggi", "sum"),
-              u65=("u65", "sum"), u0=("u0", "sum"), kk=("kk", "sum"), b_ref=("b_ref", "sum"), kuliner=("kuliner", "sum"),
-              belanja=("belanja", "sum"), jasa=("jasa", "sum"), inap=("inap", "sum")).reset_index()
-    # spesialisasi: hasil per petak tertinggi relatif terhadap rerata kota
-    # peringkat persentil hasil per petak di antara kelurahan; spesialisasi = persentil tertinggi
+                      "jasa": h.jasa_n.fillna(0), "inap": h.penginapan_n.fillna(0),
+                      "pop_jauh_bus": h.pop_jauh_bus.fillna(0) if "pop_jauh_bus" in h else 0})
+    a = pd.DataFrame(W.T @ v.values, columns=v.columns)
+    a.insert(0, "kel", [k[0] for k in kel]); a.insert(1, "kec", [k[1] for k in kel])
+    a["n"] = W.sum(axis=0)
     for k in ["food", "prod", "gold"]:
         a[k + "_rel"] = (a[k] / a.n).rank(pct=True)
     def spes(r):
@@ -236,14 +267,32 @@ def kelurahan(h, o):
     for k in ["gold", "food", "prod"]:   # per petak, supaya kelurahan luas tidak otomatis juara
         a["rank_" + k] = (a[k] / a.n).rank(ascending=False, method="min").astype(int)
     a["tinggi_pct"] = np.where(a["pop"] > 0, 100 * a.tinggi / a["pop"].replace(0, np.nan), 0)
-    # letak spanduk: petak berpenduduk terbanyak (atau pusat) di kelurahan itu
-    pos = {}
-    for kel, sub in d.groupby("kel"):
-        i = sub["pop"].idxmax() if sub["pop"].max() > 0 else sub.index[len(sub) // 2]
-        pos[kel] = i
-    a["sel"] = a.kel.map(pos)
+    a["bus_pct"] = np.where(a["pop"] > 0, 100 * (1 - a.pop_jauh_bus / a["pop"].replace(0, np.nan)), 0)
     a["slug"] = a.kel.map(slug)
-    return [{k: bersih(v, 1) for k, v in r.items()} for r in a.to_dict("records")]
+    rec = [{k: bersih(val, 1) for k, val in r.items()} for r in a.to_dict("records")]
+    for j, r in enumerate(rec):
+        w = W[:, j]
+        sel = np.where(w >= 0.25)[0]
+        if len(sel) == 0:
+            sel = np.where(w >= 0.02)[0]
+        r["cells"] = [int(i) for i in sel]
+        r["w"] = [round(float(w[i]), 3) for i in sel]
+        kp = kel[j][2]
+        lp = kp.representative_point()
+        # letak spanduk: pusat bangunan terbanyak di kelurahan bila ada, kalau tidak titik wakil poligon
+        if r["pop"] and r["pop"] > 0:
+            best = max(sel, key=lambda i: w[i] * (h.penduduk_2025.fillna(0).iloc[i]))
+            la, ln = h3.cell_to_latlng(h.h3.iloc[best])
+            from shapely.geometry import Point
+            if not kp.contains(Point(ln, la)):
+                ln, la = lp.x, lp.y
+        else:
+            ln, la = lp.x, lp.y
+        r["lbl"] = [round(ln, 5), round(la, 5)]
+        polys = list(kp.geoms) if kp.geom_type == "MultiPolygon" else [kp]
+        r["geo"] = [[[round(x, 5), round(y, 5)] for x, y in sederhana([list(c) for c in pp.exterior.coords], 0.00005)]
+                    for pp in polys if pp.area > 1e-7]
+    return rec
 
 
 def main():
@@ -251,6 +300,8 @@ def main():
     osm = pd.read_csv(sg.P / "bangunan_validasi" / "bangunan_validasi_h3_r8.csv")[["h3", "bangunan_n"]]
     h = h.drop(columns=["bangunan_n"]).merge(osm, on="h3", how="left")
     o = sg.skor(h)
+    ak = pd.read_csv(sg.P / "akses" / "akses_h3_r8.csv").drop(columns=["kecamatan", "kelurahan"])
+    h = h.merge(ak, on="h3", how="left")
 
     c = {
         "h3": kolom(h.h3), "kec": kolom(h.kecamatan), "kel": kolom(h.kelurahan), "kel_slug": [slug(x) for x in h.kelurahan],
@@ -278,6 +329,10 @@ def main():
     for b in BAHAYA:
         c[f"hz_{b}"] = kolom(h[f"{b}_mean"], 3)
         c[f"hp_{b}"] = kolom(h[f"{b}_pct_tinggi"], 0)
+    for k, col in {"bus_pct": "bus_pct_500", "bus_m": "bus_jarak_m", "jauh_bus": "pop_jauh_bus", "faskes_m": "kesehatan_jarak_m",
+                   "sekolah_m": "sekolah_jarak_m", "kantor_m": "kantor_jarak_m", "taman_m": "taman_jarak_m", "spbu_m": "spbu_jarak_m"}.items():
+        c[k] = kolom(h[col], 0)
+    c["nonusaha"] = kolom(o.cahaya_non_usaha, 3)
     c["geo"] = [[[round(lng, 5), round(lat, 5)] for lat, lng in h3.cell_to_boundary(x)] for x in h.h3]
     c["ctr"] = [[round(lng, 5), round(lat, 5)] for lat, lng in (h3.cell_to_latlng(x) for x in h.h3)]
 
