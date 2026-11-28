@@ -15,3 +15,11 @@ Diminta pengguna mengikuti cara penyajian https://karpathy.ai/usaciv/ (dipelajar
 - Bilah lensa bawah + pemilih lensa berkelompok (19 lensa; tanpa lensa agama), peta mini kiri bawah, ikon fasilitas OSM (kesehatan, kampus, pasar, terminal, bandara).
 - Tombol **Bus** di bilah bawah menyalakan lapisan rute Bus Trans Palu 2026 (data/processed/transpalu/, label diturunkan): garis penuh = pergi, putus = pulang, titik putih = tempat yang disebut poster (bukan halte). Panel memuat daftar koridor dan urutan jalan per arah; klik garis atau nomor koridor untuk menyorot.
 - Alamat mengikuti tampilan: `#at-X-Y-Z` (Z = zoom x 100), `#kel-<nama>`, `#petak-<h3>`, `#bus-<koridor>` (mis. `#bus-2b`, `#bus-semua`), ditambah `-b` (lapisan bus menyala) dan `-l-<lensa>`. Format ini dipilih karena artifact claude.ai hanya meneruskan #nama polos (bukan `#at=x,y,z`).
+
+## v3.1 (28 Nov 2026): perbaikan visual mengikuti rujukan
+- Petak menyatu (garis = warna isi); kisi tipis baru muncul mulai zoom 2,2. Bulatan Food/Production/Gold per petak mulai zoom 3,4 dan disembunyikan di profil kelurahan.
+- Latar (Teluk Palu + darat luar) dilukis sekali ke kanvas lalu dipasang sebagai gambar: laut menerus dengan perairan dangkal dan buih di pantai, darat luar bertekstur, tepi luar memudar (tanpa siluet heksagon).
+- Klik petak: wilayah di luar kelurahannya diredupkan, batas kelurahan bergaris putus emas, petak terpilih bercahaya di atas jalan dan tekstur. Klik spanduk: wilayah luar diredupkan, kamera diarahkan ke petak berpenghuni (85% warga), bukan kotak batas penuh.
+- Bug diperbaiki di scripts/build_prototipe_web.py: `sederhana()` membuang semua titik pada cincin tertutup, sehingga batas kelurahan, kecamatan, dan kota di peta kosong sejak v2. Peta v3.1 memakai batas yang sudah diperbaiki.
+- Tombol Bagikan memakai alamat situs sendiri bila dibuka di github.io.
+- Cadangan versi sebelumnya: web/_cadangan_281126/.

@@ -59,6 +59,12 @@ def sederhana(pts, tol=0.00012):
     """Douglas-Peucker sederhana pada daftar [lng, lat]."""
     if len(pts) < 3:
         return pts
+    if len(pts) > 3 and np.allclose(pts[0], pts[-1]):
+        # cincin tertutup: titik awal = titik akhir, jadi garis acuan nol dan semua titik terbuang.
+        # Belah di titik terjauh dari titik awal, sederhanakan kedua belahan.
+        a0 = np.array(pts[0])
+        far = int(np.argmax([np.hypot(*(np.array(p) - a0)) for p in pts[1:-1]])) + 1
+        return sederhana(pts[:far + 1], tol)[:-1] + sederhana(pts[far:], tol)
     a, b = np.array(pts[0]), np.array(pts[-1])
     ab = b - a
     n = np.hypot(*ab) or 1e-12
