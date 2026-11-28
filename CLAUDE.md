@@ -37,7 +37,7 @@ Katalog lengkap ada di data/katalog.csv. Inventaris per lapisan ada di Sheet "In
   - Saat bertanya ke pengguna (wawancara gaya, durasi, dll.), tulis pilihan sebagai teks bernomor A/B/C/D; kartu bertombol tidak terlihat olehnya
 
 ## Status repo GitHub
-- main = f65a776 (PDAM + Palu dalam angka). Pembaruan CLAUDE.md ada di PR #1 (https://github.com/Sisril/peta-civ-palu/pull/1, branch claude/project-thread-0kykk4), belum di-merge per 28 Nov; merge agar CLAUDE.md di repo sama dengan laptop. index.html di main = peta terbaru, Pages tidak perlu diperbarui untuk PR ini
+- PR #1 (pembaruan CLAUDE.md: Pages, web v3, trailer v3/v4) sudah di-merge ke main 28 Nov 2026. index.html di main = peta terbaru
 - Salinan kerja ada tiga: laptop (~/Desktop/peta-civ-palu, paling lengkap termasuk data/raw/ dan video), repo GitHub (tanpa data/raw/ dan video), dan folder proyek /mnt/project-files/peta-civ-palu/. Samakan CLAUDE.md di ketiganya setiap kali diubah
 
 ## Catatan penting
